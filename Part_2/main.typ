@@ -18,10 +18,7 @@
 #set text(lang: "ru", hyphenate: true)
 #set par(justify: true)
 
-// Псевдокод алгоритмов: подпись сверху, как у листингов
-#show figure.where(kind: "algorithm"): set figure.caption(position: top)
-#show figure.where(kind: "algorithm"): set align(left)
-#show figure.caption.where(kind: "algorithm"): set align(left)
+// Алгоритмы представлены блок-схемами и UML-диаграммой деятельности.
 
 // TODO: abstract.typ, terms.typ, abbreviations.typ пишутся в конце работы
 #outline()
@@ -33,7 +30,7 @@
 
 #include "1chap.typ"
 #include "2chap.typ"
-// #include "3chap.typ"
+#include "3chap.typ"
 // #include "4chap.typ"
 // #include "5concl.typ"
 
