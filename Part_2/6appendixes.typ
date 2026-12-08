@@ -33,7 +33,7 @@
 
 Общая схема А1--А7 приведена на рисунке @fig:pipeline. Блоки с двойными боковыми линиями обозначают предопределённые процессы, подробно показанные на отдельных схемах.
 
-#figure(image("assets/pipeline_flow.png", width: 70%), caption: [Блок-схема общего процесса сбора и анализа А1--А7]) <fig:pipeline>
+#figure(image("assets/pipeline_flow.png", width: 70%), caption: [Блок-схема сбора, обработки и анализа А1--А7]) <fig:pipeline>
 
 #pagebreak()
 #figure(image("assets/prepare_flow.png", width: 88%), caption: [Блок-схема подготовки сессии сбора А1]) <fig:prepare>
