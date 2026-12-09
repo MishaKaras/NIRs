@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" type="device">
+<diagram id="page1" name="5.4 Последовательности"><mxGraphModel dx="1426" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="900" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n2" value="Исследователь" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="60" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n3" value="Оркестратор
+сбора" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="230" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n4" value="Планировщик
+очереди" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="420" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n5" value="Коллектор
+уровня" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="610" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n6" value="Среда стенда
+(API)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="800" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n7" value="Модуль
+целостности" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="980" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n8" value="Хранилище" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1160" y="30" width="120" height="800" as="geometry"/></mxCell>
+<mxCell id="n9" value="loop  [для каждого артефакта по убыванию волатильности]" style="shape=umlFrame;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B8860B;verticalAlign=top;fontSize=10;fontStyle=2;width=300;height=20;" vertex="1" parent="1"><mxGeometry x="180" y="150" width="1010" height="560" as="geometry"/></mxCell>
+<mxCell id="n10" value="запустить сбор(дескриптор)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="120" y="110" as="sourcePoint"/><mxPoint x="290" y="110" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n11" value="построить очередь(profile)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="140" as="sourcePoint"/><mxPoint x="480" y="140" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n12" value="очередь по волатильности" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="480" y="200" as="sourcePoint"/><mxPoint x="290" y="200" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n13" value="next()" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="240" as="sourcePoint"/><mxPoint x="480" y="240" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n14" value="artifactSpec" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="480" y="265" as="sourcePoint"/><mxPoint x="290" y="265" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n15" value="collect(spec)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="300" as="sourcePoint"/><mxPoint x="670" y="300" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n16" value="t_start (UTC)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="330" as="sourcePoint"/><mxPoint x="671" y="330" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n17" value="чтение данных (read-only, без exec)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="360" as="sourcePoint"/><mxPoint x="860" y="360" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n18" value="сырые данные" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="860" y="385" as="sourcePoint"/><mxPoint x="670" y="385" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n19" value="hash(raw)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="420" as="sourcePoint"/><mxPoint x="1040" y="420" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n20" value="sha256" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1040" y="445" as="sourcePoint"/><mxPoint x="670" y="445" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n21" value="provenance + t_end (UTC)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="480" as="sourcePoint"/><mxPoint x="671" y="480" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n22" value="сохранить(artifact + provenance)" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="510" as="sourcePoint"/><mxPoint x="1220" y="510" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n23" value="записать строку chain of custody" style="html=1;endArrow=block;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="535" as="sourcePoint"/><mxPoint x="1040" y="535" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n24" value="artifactId" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="670" y="570" as="sourcePoint"/><mxPoint x="290" y="570" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="n25" value="сбор завершён, передан на анализ" style="html=1;endArrow=block;dashed=1;strokeColor=#2C5AA0;fontSize=10;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="290" y="740" as="sourcePoint"/><mxPoint x="120" y="740" as="targetPoint"/></mxGeometry></mxCell>
+</root>
+</mxGraphModel></diagram>
+</mxfile>

@@ -1,0 +1,65 @@
+<mxfile host="app.diagrams.net" type="device">
+<diagram id="page1" name="5.2 Компонентов"><mxGraphModel dx="1426" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="900" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n2" value="Система автоматизированного сбора и анализа артефактов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#2C5AA0;verticalAlign=top;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="30" y="30" width="760" height="760" as="geometry"/></mxCell>
+<mxCell id="n3" value="Оркестратор сбора
+(Collection Orchestrator)" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="70" width="200" height="50" as="geometry"/></mxCell>
+<mxCell id="n4" value="Селектор артефактов
+(по типу инцидента)" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="140" width="200" height="50" as="geometry"/></mxCell>
+<mxCell id="n5" value="Планировщик очереди
+(order of volatility)" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="210" width="200" height="50" as="geometry"/></mxCell>
+<mxCell id="n6" value="Коллекторы уровней" style="shape=folder;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;verticalAlign=top;fontStyle=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="60" y="290" width="700" height="90" as="geometry"/></mxCell>
+<mxCell id="n7" value="Коллектор
+контейнера/runtime" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="80" y="320" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="n8" value="Коллектор
+хост ОС/ядра" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="220" y="320" width="120" height="50" as="geometry"/></mxCell>
+<mxCell id="n9" value="Коллектор
+оркестратора" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="350" y="320" width="120" height="50" as="geometry"/></mxCell>
+<mxCell id="n10" value="Коллектор
+образа/реестра" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="480" y="320" width="120" height="50" as="geometry"/></mxCell>
+<mxCell id="n11" value="Сетевой
+коллектор" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="610" y="320" width="120" height="50" as="geometry"/></mxCell>
+<mxCell id="n12" value="Модуль целостности
+(хеш, chain of custody)" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="300" y="410" width="230" height="50" as="geometry"/></mxCell>
+<mxCell id="n13" value="Хранилище доказательств
+(Evidence Store)" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="310" y="485" width="210" height="50" as="geometry"/></mxCell>
+<mxCell id="n14" value="Модуль нормализации
+и корреляции" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="320" y="560" width="200" height="50" as="geometry"/></mxCell>
+<mxCell id="n15" value="Модуль правил IoC / ATT&amp;CK" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="310" y="635" width="220" height="40" as="geometry"/></mxCell>
+<mxCell id="n16" value="Генератор отчётов" style="shape=component;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontSize=11;" vertex="1" parent="1"><mxGeometry x="330" y="700" width="180" height="40" as="geometry"/></mxCell>
+<mxCell id="n17" value="Исследователь
+(IR-аналитик)" style="shape=umlActor;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1"><mxGeometry x="850" y="380" width="40" height="80" as="geometry"/></mxCell>
+<mxCell id="n18" value="Исследуемая среда стенда" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#999999;fontSize=11;" vertex="1" parent="1"><mxGeometry x="880" y="60" width="580" height="280" as="geometry"/></mxCell>
+<mxCell id="n19" value="Docker / containerd API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontColor=#1a1a1a;fontSize=12;" vertex="1" parent="1"><mxGeometry x="920" y="110" width="160" height="40" as="geometry"/></mxCell>
+<mxCell id="n20" value="auditd / eBPF / /proc" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontColor=#1a1a1a;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1100" y="110" width="160" height="40" as="geometry"/></mxCell>
+<mxCell id="n21" value="Kubernetes API / kubelet / etcd" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontColor=#1a1a1a;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1280" y="110" width="160" height="40" as="geometry"/></mxCell>
+<mxCell id="n22" value="Реестр образов / CI-CD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontColor=#1a1a1a;fontSize=12;" vertex="1" parent="1"><mxGeometry x="950" y="250" width="170" height="40" as="geometry"/></mxCell>
+<mxCell id="n23" value="CNI / CoreDNS / flow logs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;fontColor=#1a1a1a;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1200" y="250" width="180" height="40" as="geometry"/></mxCell>
+<mxCell id="n24" value="дескриптор инцидента" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n17" target="n3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n4" target="n5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n7"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n9"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n11"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n32" value="read-only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n7" target="n19"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n33" value="read-only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n8" target="n20"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n34" value="read-only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n9" target="n21"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n35" value="read-only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n10" target="n22"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n36" value="read-only" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n11" target="n23"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n7" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n8" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n9" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n10" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n11" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n13" target="n14"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n14" target="n15"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n15" target="n16"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n46" value="отчёт об инциденте" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n16" target="n17"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel></diagram>
+</mxfile>

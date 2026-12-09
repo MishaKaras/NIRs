@@ -1,0 +1,100 @@
+[
+  {
+    "diagram": "pipeline_flow",
+    "blocks": 12,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "prepare_flow",
+    "blocks": 14,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "collect_algorithm",
+    "blocks": 16,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "verify_flow",
+    "blocks": 17,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "attribute_flow",
+    "blocks": 15,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "timeline_flow",
+    "blocks": 7,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "detection_flow",
+    "blocks": 10,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "report_flow",
+    "blocks": 11,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "state_artifact",
+    "blocks": 13,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "correlation",
+    "blocks": 7,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "class_collect",
+    "blocks": 6,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "class_evidence",
+    "blocks": 6,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "class_analysis",
+    "blocks": 6,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  },
+  {
+    "diagram": "class_rules",
+    "blocks": 4,
+    "foreign_block_hits": [],
+    "line_label_hits": [],
+    "flow_errors": []
+  }
+]

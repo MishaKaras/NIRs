@@ -1,0 +1,128 @@
+{
+  "protected_files_unchanged": 22,
+  "total_pages": 63,
+  "previous_total_pages": 62,
+  "intro_page": 4,
+  "main_text_pages_so_far": 39,
+  "chapters": [
+    [
+      "ВВЕДЕНИЕ",
+      4
+    ],
+    [
+      "1 Постановка задачи",
+      6
+    ],
+    [
+      "2 Модель и алгоритмы автоматизированного сбора и анализа цифровых артефактов",
+      9
+    ],
+    [
+      "3 Спецификация требований и перечень собираемых артефактов",
+      23
+    ],
+    [
+      "4 Выбор технологического стека",
+      35
+    ],
+    [
+      "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ",
+      43
+    ],
+    [
+      "А UML-диаграммы классов модели",
+      48
+    ],
+    [
+      "Б Блок-схемы алгоритмов обработки",
+      52
+    ],
+    [
+      "В Спецификация функциональных требований и трассировка",
+      58
+    ],
+    [
+      "Г Состав технологического стека",
+      62
+    ]
+  ],
+  "artifact_types": [
+    "host.proc",
+    "host.audit",
+    "ctr.net",
+    "ctr.upper",
+    "ctr.inspect",
+    "ctr.logs",
+    "pod.spec",
+    "k8s.events",
+    "k8s.audit",
+    "k8s.objects",
+    "img.meta",
+    "img.registry",
+    "net.dns"
+  ],
+  "active_requirement_rows": 27,
+  "deferred_requirement_rows": [
+    "6.1--6.3",
+    "8.3"
+  ],
+  "missing_citation_keys": [],
+  "uncited_bibliography_entries": [],
+  "scientific_sources_2021_onward": 14,
+  "long_dashes_in_technical_text": {
+    "1chap.typ": 0,
+    "2chap.typ": 0,
+    "3chap.typ": 0,
+    "6appendixes.typ": 0,
+    "intro.typ": 0
+  },
+  "revised_diagrams": [
+    "attribute_flow",
+    "detection_flow",
+    "correlation",
+    "class_collect",
+    "class_analysis",
+    "class_rules",
+    "usecase"
+  ],
+  "pages_with_changed_text": [
+    2,
+    3,
+    5,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    38,
+    39,
+    41,
+    42,
+    56,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ]
+}

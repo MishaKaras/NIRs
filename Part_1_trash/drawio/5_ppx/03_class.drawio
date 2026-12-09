@@ -1,0 +1,137 @@
+<mxfile host="app.diagrams.net" type="device">
+<diagram id="page1" name="5.3 Классов"><mxGraphModel dx="1426" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1000" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n2" value="&lt;b&gt;IncidentDescriptor&lt;/b&gt;
+——————————————————————
++ incidentId : UUID
++ type : IncidentClass
++ targetSelector : String
++ clusterContext : String
++ createdAt : DateTime" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="30" y="40" width="210" height="120" as="geometry"/></mxCell>
+<mxCell id="n3" value="&lt;b&gt;CollectionProfile&lt;/b&gt;
+——————————————————————
++ specs : List&lt;ArtifactSpec&gt;
+——————————————————————
++ deriveFromIncident(type)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="30" y="230" width="210" height="88" as="geometry"/></mxCell>
+<mxCell id="n4" value="&lt;b&gt;ArtifactSpec&lt;/b&gt;
+——————————————————————
++ name : String
++ level : InfraLevel
++ volatility : Volatility
++ priority : int
++ collectorId : String
++ lossCondition : String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="30" y="430" width="210" height="136" as="geometry"/></mxCell>
+<mxCell id="n5" value="&lt;b&gt;CollectionQueue&lt;/b&gt;
+——————————————————————
+——————————————————————
++ orderByVolatility()
++ next() : ArtifactSpec" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="30" y="670" width="210" height="88" as="geometry"/></mxCell>
+<mxCell id="n6" value="&lt;b&gt;ArtifactCollector {abstract}&lt;/b&gt;
+——————————————————————
++ level : InfraLevel
+——————————————————————
++ collect(spec) : Artifact
++ isSourceAvailable(spec)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="560" y="40" width="210" height="104" as="geometry"/></mxCell>
+<mxCell id="n7" value="&lt;b&gt;ContainerCollector&lt;/b&gt;
+——————————————————————" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="320" y="250" width="150" height="40" as="geometry"/></mxCell>
+<mxCell id="n8" value="&lt;b&gt;HostCollector&lt;/b&gt;
+——————————————————————" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="480" y="250" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="n9" value="&lt;b&gt;OrchestratorCollector&lt;/b&gt;
+——————————————————————" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="620" y="250" width="160" height="40" as="geometry"/></mxCell>
+<mxCell id="n10" value="&lt;b&gt;ImageRegistryCollector&lt;/b&gt;
+——————————————————————" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="790" y="250" width="170" height="40" as="geometry"/></mxCell>
+<mxCell id="n11" value="&lt;b&gt;NetworkCollector&lt;/b&gt;
+——————————————————————" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="970" y="250" width="150" height="40" as="geometry"/></mxCell>
+<mxCell id="n12" value="&lt;b&gt;Artifact&lt;/b&gt;
+——————————————————————
++ artifactId : UUID
++ name : String
++ level : InfraLevel
++ rawRef : Path
++ sha256 : String
++ tStart : DateTime
++ tEnd : DateTime" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="840" y="430" width="210" height="152" as="geometry"/></mxCell>
+<mxCell id="n13" value="&lt;b&gt;Provenance&lt;/b&gt;
+——————————————————————
++ containerId : String
++ podUid : String
++ namespace : String
++ nodeName : String
++ hostPid : int
++ cgroupId : String
++ collectorVersion : String
++ command : String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="840" y="700" width="210" height="168" as="geometry"/></mxCell>
+<mxCell id="n14" value="&lt;b&gt;NormalizedEvent&lt;/b&gt;
+——————————————————————
++ ts : DateTime
++ level : InfraLevel
++ containerId : String
++ podUid : String
++ eventType : String
++ payload : Map" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="320" y="700" width="210" height="136" as="geometry"/></mxCell>
+<mxCell id="n15" value="&lt;b&gt;CorrelationEngine&lt;/b&gt;
+——————————————————————
+——————————————————————
++ normalize(List&lt;Artifact&gt;)
++ correlate(List&lt;Event&gt;) : Timeline" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="560" y="470" width="210" height="88" as="geometry"/></mxCell>
+<mxCell id="n16" value="&lt;b&gt;IoCRule&lt;/b&gt;
+——————————————————————
++ ruleId : String
++ incidentClass : IncidentClass
++ attackTechnique : String
+——————————————————————
++ match(event) : bool" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1110" y="470" width="210" height="120" as="geometry"/></mxCell>
+<mxCell id="n17" value="&lt;b&gt;AnalysisResult&lt;/b&gt;
+——————————————————————
++ timeline : Timeline
++ findings : List&lt;IoCRule&gt;
++ attackMapping : List&lt;String&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1110" y="230" width="210" height="88" as="geometry"/></mxCell>
+<mxCell id="n18" value="&lt;b&gt;ForensicReport&lt;/b&gt;
+——————————————————————
++ artifacts : List&lt;Artifact&gt;
++ analysis : AnalysisResult
++ manifest : List&lt;Entry&gt;
+——————————————————————
++ export() : File" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="1110" y="40" width="210" height="120" as="geometry"/></mxCell>
+<mxCell id="n19" value="&lt;b&gt;«enum» IncidentClass&lt;/b&gt;
+——————————————————————
+IMAGE_SUPPLY_CHAIN
+CONTAINER_RUNTIME
+CONTAINER_ESCAPE
+ORCHESTRATOR
+NETWORK_RESOURCE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="30" y="850" width="190" height="120" as="geometry"/></mxCell>
+<mxCell id="n20" value="&lt;b&gt;«enum» InfraLevel&lt;/b&gt;
+——————————————————————
+CONTAINER_RUNTIME
+HOST_OS_KERNEL
+ORCHESTRATOR
+IMAGE_REGISTRY
+NETWORK" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="240" y="850" width="170" height="120" as="geometry"/></mxCell>
+<mxCell id="n21" value="&lt;b&gt;«enum» Volatility&lt;/b&gt;
+——————————————————————
+MAX
+HIGH
+MEDIUM
+LOW" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2C5AA0;align=left;verticalAlign=top;spacingLeft=6;fontSize=10;" vertex="1" parent="1"><mxGeometry x="430" y="850" width="120" height="104" as="geometry"/></mxCell>
+<mxCell id="n22" value="порождает 1..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n2" target="n3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n23" value="1..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=0;endArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n3" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n24" value="строит" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n3" target="n5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n25" value="упорядочивает" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n5" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n7" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n8" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n9" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n10" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=0;startArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n11" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n31" value="создаёт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n6" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n32" value="1..1 сопровождается" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n12" target="n13"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n33" value="читает" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n15" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n34" value="создаёт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;dashed=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n15" target="n14"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n15" target="n17"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n36" value="1..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=0;endArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n17" target="n16"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n37" value="1..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=0;endArrow=none;strokeColor=#2C5AA0;" edge="1" parent="1" source="n18" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2C5AA0;" edge="1" parent="1" source="n18" target="n17"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel></diagram>
+</mxfile>

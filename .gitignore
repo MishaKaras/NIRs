@@ -1,1 +1,38 @@
-*trash
+# Авторские материалы в Part_*_trash версионируются на общих основаниях.
+# Кеши и локальные окружения.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*~
+# Автоматические резервные копии редактора draw.io.
+.$*.drawio.bkp
+
+# Скачанные зависимости предварительных Python-проб.
+/Part_2_trash/task3/experiments/integrity/deps/
+
+# Автоматические копии исходного состояния, рендеры и журналы экспорта.
+# Авторские скрипты, небольшие JSON-результаты и тестовые данные здесь сохраняются.
+/Part_2_trash/review_*/before/
+/Part_2_trash/review_*/pages/
+/Part_2_trash/review_*/*.png
+/Part_2_trash/review_*/*.pdf
+/Part_2_trash/review_*/*.log
+/Part_2_trash/review_revision/export-out.txt
+/Part_2_trash/review_revision/export-err.txt
+
+# Временные каталоги упаковки и проверки переноса, повторные архивы.
+/Part_2_trash/review_plan/package/
+/Part_2_trash/review_plan/unpacked/
+/Part_2_trash/review_plan/support-package/
+/Part_2_trash/review_plan/support-unpacked/
+/Part_2_trash/transfer/
+
+# Промежуточные экспорты схем; актуальные рисунки отчёта находятся в Part_2/assets.
+/Part_2_trash/drawio/1chap/png/
+/Part_2_trash/drawio/2chap/png/

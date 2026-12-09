@@ -1,0 +1,97 @@
+<mxfile host="Electron">
+  <diagram id="sequence" name="Сценарий — диаграмма последовательности">
+    <mxGraphModel dx="758" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lifeK" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Координатор" vertex="1">
+          <mxGeometry height="470" width="120" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeA" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d5e8d4;strokeColor=#82b366;" value="Агент сбора" vertex="1">
+          <mxGeometry height="470" width="140" x="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actA" parent="lifeA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="60" width="10" x="65" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeS" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d5e8d4;strokeColor=#82b366;" value="Хранилище" vertex="1">
+          <mxGeometry height="470" width="120" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dYSSdRzald52kI3OtulZ-3" connectable="0" parent="lifeS" style="group" value="" vertex="1">
+          <mxGeometry height="40" width="210" x="-100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dYSSdRzald52kI3OtulZ-1" parent="dYSSdRzald52kI3OtulZ-3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;" value="" vertex="1">
+          <mxGeometry height="40" width="150" as="geometry" />
+        </mxCell>
+        <mxCell id="noteA" parent="dYSSdRzald52kI3OtulZ-3" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;" value="внутри: docker/crictl,&lt;br&gt;/proc, auditd, eBPF" vertex="1">
+          <mxGeometry height="40" width="200" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeAn" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Анализатор" vertex="1">
+          <mxGeometry height="470" width="260" x="600" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actAn" parent="lifeAn" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="125" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="dYSSdRzald52kI3OtulZ-4" connectable="0" parent="lifeAn" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="140" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="dYSSdRzald52kI3OtulZ-2" parent="dYSSdRzald52kI3OtulZ-4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=16;" value="" vertex="1">
+          <mxGeometry height="60" width="100" as="geometry" />
+        </mxCell>
+        <mxCell id="noteAn" parent="dYSSdRzald52kI3OtulZ-4" style="text;html=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none;" value="внутри: timeline,&lt;br&gt;поиск IoC" vertex="1">
+          <mxGeometry height="40" width="90" x="5" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="actK" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="320" width="10" x="135" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="actS" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="495" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" style="html=1;endArrow=block;rounded=0;" value="инцидент (класс, цель)">
+          <mxGeometry relative="1" x="-0.2381" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="30" y="120" as="sourcePoint" />
+            <mxPoint x="135" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" edge="1" parent="1" style="html=1;endArrow=block;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="actA" value="план сбора">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="160" as="sourcePoint" />
+            <mxPoint x="320" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" edge="1" parent="1" source="actA" style="html=1;endArrow=block;rounded=0;exitX=0.938;exitY=0.849;exitDx=0;exitDy=0;exitPerimeter=0;" value="артефакт + хеш">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="210" as="sourcePoint" />
+            <mxPoint x="495" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" edge="1" parent="1" style="html=1;endArrow=open;dashed=1;rounded=0;" value="манифест">
+          <mxGeometry relative="1" x="0.5143" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="495" y="255" as="sourcePoint" />
+            <mxPoint x="145" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" edge="1" parent="1" style="html=1;endArrow=block;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="actAn" value="обработка и анализ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="320" as="sourcePoint" />
+            <mxPoint x="720" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" edge="1" parent="1" source="actAn" style="html=1;endArrow=open;dashed=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" value="находки">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="400" as="sourcePoint" />
+            <mxPoint x="145" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" edge="1" parent="1" style="html=1;endArrow=block;rounded=0;" value="отчёт расследования">
+          <mxGeometry relative="1" x="0.0476" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="135" y="440" as="sourcePoint" />
+            <mxPoint x="30" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

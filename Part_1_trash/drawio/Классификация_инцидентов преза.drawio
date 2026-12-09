@@ -1,0 +1,118 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="nk4HHReKMfbYiku8QcFn">
+    <mxGraphModel dx="2615" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;" value="Инциденты ИБ в контейнерных средах" vertex="1">
+          <mxGeometry height="40" width="1040" x="-40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;labelBackgroundColor=none;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Компрометация формирования и доставки образа" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="Инциденты в контейнере (среда выполнения)" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Нарушение изоляции и компрометация узла" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Инциденты в оркестраторе" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=14;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Сетевые и ресурсные инциденты" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Компрометация целостности образа" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Использование уязвимого образа" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Компрометация зависимостей" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Компрометация CI/CD-пайплайна" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="70" width="200" x="170" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Несанкционированное выполнение команд" vertex="1">
+          <mxGeometry height="70" width="200" x="170" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Модификация ФС и закрепление" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Эксфильтрация и C2" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Побег через небезопасную конфигурацию" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Эксплуатация уязвимости ядра / runc" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="70" width="200" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Злоупотребление монтированием томов" vertex="1">
+          <mxGeometry height="70" width="200" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Злоупотребление API и RBAC" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Нарушение политики допуска" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Компрометация etcd" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Горизонтальное перемещение" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;fontStyle=1" value="Злоупотребление ресурсами" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="210" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

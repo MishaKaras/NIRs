@@ -1,0 +1,190 @@
+﻿[
+    {
+        "Path":  "Part_1\\1chap.typ",
+        "SHA256":  "4A7F8FB41B5EDAC3E935F7950C92B5EAF079DBAD69D5B5051E6DF5500A7CDC2E"
+    },
+    {
+        "Path":  "Part_1\\2chap.typ",
+        "SHA256":  "EC752126EE25DC34755FB2F69C762DF8DD63EF22489D0E366790F8D28F9041F6"
+    },
+    {
+        "Path":  "Part_1\\3chap.typ",
+        "SHA256":  "0F760F4C69A90D9E6BC3F006B8814FE8B6C3CDFEA06DC89E2B8E9B8D4CDC122F"
+    },
+    {
+        "Path":  "Part_1\\4chap.typ",
+        "SHA256":  "11222C5356979A96124E765E8B7128917EED980867353047E028C678AA3912C6"
+    },
+    {
+        "Path":  "Part_1\\5concl.typ",
+        "SHA256":  "664541857151B55911DFFC1E13038FA4B76F77719E70FB1D5DD73F39557134CA"
+    },
+    {
+        "Path":  "Part_1\\6appendixes.typ",
+        "SHA256":  "E52BF38F8A606C23E531ACEC3AA609E3991D6C3D4CFAA4A5FBBE69E0B71E2B6E"
+    },
+    {
+        "Path":  "Part_1\\abbreviations.typ",
+        "SHA256":  "6ADA9C1648D58972946243D87517E334F5AF77EF244C4016C1F5951DDD7CBBBA"
+    },
+    {
+        "Path":  "Part_1\\abstract.typ",
+        "SHA256":  "F7C0CBE878B753735EA12361717973FBAFCBF2DB476E4E632CCFFF87A1E3CE72"
+    },
+    {
+        "Path":  "Part_1\\intro.typ",
+        "SHA256":  "900E3B471E6F9E078439991176CA011660C23AC1FBD2BD83CF096552402990F2"
+    },
+    {
+        "Path":  "Part_1\\main.pdf",
+        "SHA256":  "B45EAF74DF1E13DBB611589779A5AE5F6069BD04464446392FB53908DBC61A3C"
+    },
+    {
+        "Path":  "Part_1\\main.typ",
+        "SHA256":  "A89D121F0643272A82ABE1E6407F1694893BFE123FB0E25781317AE95FAEDC2C"
+    },
+    {
+        "Path":  "Part_1\\postanovka.typ",
+        "SHA256":  "0ACD5CC71A70F0BF9AFF030D4050CA8DF10F88F38BA89A93030F5C7DD954D594"
+    },
+    {
+        "Path":  "Part_1\\prilozheniya.typ",
+        "SHA256":  "BD9110475C9C25241A898B9DFC7698FA265D17DC35B35214B8703890D6E2BBF0"
+    },
+    {
+        "Path":  "Part_1\\references.bib",
+        "SHA256":  "AA7B243F7EF791E7C0A4AA370A638F23C22F6B5BF3B0BA91013739443F6E9859"
+    },
+    {
+        "Path":  "Part_1\\terms.typ",
+        "SHA256":  "249706AA691E52EA8E476BD36051F252D0EBF07B9D119A615821236B6D6AAE69"
+    },
+    {
+        "Path":  "Part_1\\title-mephi.typ",
+        "SHA256":  "489F319E3D993B8FCA23B254465E09831E76C1CAA07CF613D3ACA50CF5FA70C6"
+    },
+    {
+        "Path":  "Part_1\\assets\\activity.png",
+        "SHA256":  "71C6E451683D9BB2838E0DDBC64105E8409C3C6AB768532D8164209895A5EA0F"
+    },
+    {
+        "Path":  "Part_1\\assets\\components.png",
+        "SHA256":  "FE548877E948B6CDA48CA8C75B562012FAE337FAC1DA21EA7B4186B8ADADF5B8"
+    },
+    {
+        "Path":  "Part_1\\assets\\sequence_общая.png",
+        "SHA256":  "C226D515FAEC53BA5D33551036922ED9D9CCE3DBCF0E0CDBCDF7B7FC68670F5B"
+    },
+    {
+        "Path":  "Part_1\\assets\\VM vs Container.png",
+        "SHA256":  "51DC35D0EB1D78AD169DC679C958C404647D1342F4F67E7026C0261FAD85CD8F"
+    },
+    {
+        "Path":  "Part_1\\assets\\Классификация_инцидентов.png",
+        "SHA256":  "E102579A819842A2FDBF2AE2EFB91BEA61C125D93948BFF48ADB719AA455DB7F"
+    },
+    {
+        "Path":  "Part_2\\1chap.typ",
+        "SHA256":  "B6084A2CF5E36086439695688AEAE8D46699706F80723745D0C9FFB749FC6F71"
+    },
+    {
+        "Path":  "Part_2\\2chap.typ",
+        "SHA256":  "9825368371BA710E8A919A8E60CC326E779ACB130DB374DB469416D9DB350340"
+    },
+    {
+        "Path":  "Part_2\\3chap.typ",
+        "SHA256":  "69C7AF335A40D547B68A1A3C557CA3FD4316C1275F6712B8C372E8B29696BB14"
+    },
+    {
+        "Path":  "Part_2\\6appendixes.typ",
+        "SHA256":  "6E9F90BFE93DC5289CB2579BDCA8EB0A8DD4A03559261A19CC4E936E4FE5C20C"
+    },
+    {
+        "Path":  "Part_2\\intro.typ",
+        "SHA256":  "214A99DFCE0BDDF8562B68744CA4B7EA318D1F41E1CE16B103EC6BEB07AF9E16"
+    },
+    {
+        "Path":  "Part_2\\main.pdf",
+        "SHA256":  "BBA29AD0A5BE41A44B447507A9294B7F2AA2CEF2E91FB1E0E7917549A45158D5"
+    },
+    {
+        "Path":  "Part_2\\main.typ",
+        "SHA256":  "2D7781780E8484F16054FCBF681690ED1DFB3E9D84CE377229C0D5BBFA2E92A7"
+    },
+    {
+        "Path":  "Part_2\\postanovka.typ",
+        "SHA256":  "42E52DA1BD81699E63820D50B9D12F7317710CBE101ED884B4545524AF1D6D8D"
+    },
+    {
+        "Path":  "Part_2\\references.bib",
+        "SHA256":  "A0FDC039DDD2ECD93D4FF5D7B26EE897079235E6CA4BD812DA900B7C493446C3"
+    },
+    {
+        "Path":  "Part_2\\table-helpers.typ",
+        "SHA256":  "377FB9963ED8E02D46347082AA06A43AF0D883D5A9C612AB608C72C5778E8A64"
+    },
+    {
+        "Path":  "Part_2\\title-mephi.typ",
+        "SHA256":  "489F319E3D993B8FCA23B254465E09831E76C1CAA07CF613D3ACA50CF5FA70C6"
+    },
+    {
+        "Path":  "Part_2\\assets\\attribute_flow.png",
+        "SHA256":  "8A0C2B6F45E07D8750EA3C59F3D168EEC0839A98E7BDDAE5ACF2FFFE0C1CC039"
+    },
+    {
+        "Path":  "Part_2\\assets\\class_analysis.png",
+        "SHA256":  "E26A68E39D7F93AE9F26F51B3E7674F0835C66F5E762E30A5C4419F192CFD8A7"
+    },
+    {
+        "Path":  "Part_2\\assets\\class_collect.png",
+        "SHA256":  "449CC165B3BD892F1A63A2E76D2C614E33A744D71497A6571ADF61098FAF44CE"
+    },
+    {
+        "Path":  "Part_2\\assets\\class_evidence.png",
+        "SHA256":  "1AB1EBC74A803F580955C8C28E777A2330888B17DC0134C035971DC2368A1E0A"
+    },
+    {
+        "Path":  "Part_2\\assets\\class_rules.png",
+        "SHA256":  "9DC2F4EE5B7D80A2191AF3A755D1E2E384C2D4EA64C85662F41FEA684CFE8C47"
+    },
+    {
+        "Path":  "Part_2\\assets\\collect_algorithm.png",
+        "SHA256":  "B277320329E59EDDCF23F93F66E6C4052AE8D887C60059D43A17DD7DC4F2F7FC"
+    },
+    {
+        "Path":  "Part_2\\assets\\correlation.png",
+        "SHA256":  "DD02E95015017E7F8E2748FDD3324203C7E900BE7C83ECDF20DE3F79C9CDA1FE"
+    },
+    {
+        "Path":  "Part_2\\assets\\detection_flow.png",
+        "SHA256":  "123EB0BB3660F1675AF123140E89725044F36FFE3D21FE9A023628A54BDD988F"
+    },
+    {
+        "Path":  "Part_2\\assets\\pipeline_flow.png",
+        "SHA256":  "FDC363B711128E7FE0FEE55897CEE3C6B7A7066D12A798EA4D8C9F5BF39FC954"
+    },
+    {
+        "Path":  "Part_2\\assets\\prepare_flow.png",
+        "SHA256":  "ECE55E83F3C16AB2CACAFB0B9396C03B13787C9999B3E33ECF272692A7F112F4"
+    },
+    {
+        "Path":  "Part_2\\assets\\report_flow.png",
+        "SHA256":  "E708609A7E491D604CE42CC8DD8E65F9D8A9CF27BCF13E0AA557FACE63C71229"
+    },
+    {
+        "Path":  "Part_2\\assets\\state_artifact.png",
+        "SHA256":  "DEECC7CC0630CB360515844DAB309B18DB903A91B3A9AB41BBD763925F6608A8"
+    },
+    {
+        "Path":  "Part_2\\assets\\timeline_flow.png",
+        "SHA256":  "B3AA77F1D3CA650F5FE9DEBB0BA4BE385548597A89FE79B780A437848A742643"
+    },
+    {
+        "Path":  "Part_2\\assets\\usecase.png",
+        "SHA256":  "7FBEA80B9795460EA162048C99888AE9CDCD03213AB72204FF662B0D504F7FA2"
+    },
+    {
+        "Path":  "Part_2\\assets\\verify_flow.png",
+        "SHA256":  "593978295B768608F29CDD149B1F1547F37BFC7A765AD5705207C62D8A3D4020"
+    }
+]

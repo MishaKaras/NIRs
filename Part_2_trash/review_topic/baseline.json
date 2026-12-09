@@ -1,0 +1,242 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4A7F8FB41B5EDAC3E935F7950C92B5EAF079DBAD69D5B5051E6DF5500A7CDC2E",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\1chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EC752126EE25DC34755FB2F69C762DF8DD63EF22489D0E366790F8D28F9041F6",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\2chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0F760F4C69A90D9E6BC3F006B8814FE8B6C3CDFEA06DC89E2B8E9B8D4CDC122F",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\3chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "11222C5356979A96124E765E8B7128917EED980867353047E028C678AA3912C6",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\4chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "664541857151B55911DFFC1E13038FA4B76F77719E70FB1D5DD73F39557134CA",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\5concl.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E52BF38F8A606C23E531ACEC3AA609E3991D6C3D4CFAA4A5FBBE69E0B71E2B6E",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\6appendixes.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6ADA9C1648D58972946243D87517E334F5AF77EF244C4016C1F5951DDD7CBBBA",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\abbreviations.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F7C0CBE878B753735EA12361717973FBAFCBF2DB476E4E632CCFFF87A1E3CE72",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\abstract.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "900E3B471E6F9E078439991176CA011660C23AC1FBD2BD83CF096552402990F2",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\intro.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B45EAF74DF1E13DBB611589779A5AE5F6069BD04464446392FB53908DBC61A3C",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\main.pdf"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A89D121F0643272A82ABE1E6407F1694893BFE123FB0E25781317AE95FAEDC2C",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\main.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0ACD5CC71A70F0BF9AFF030D4050CA8DF10F88F38BA89A93030F5C7DD954D594",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\postanovka.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BD9110475C9C25241A898B9DFC7698FA265D17DC35B35214B8703890D6E2BBF0",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\prilozheniya.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AA7B243F7EF791E7C0A4AA370A638F23C22F6B5BF3B0BA91013739443F6E9859",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\references.bib"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "249706AA691E52EA8E476BD36051F252D0EBF07B9D119A615821236B6D6AAE69",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\terms.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "489F319E3D993B8FCA23B254465E09831E76C1CAA07CF613D3ACA50CF5FA70C6",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\title-mephi.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "71C6E451683D9BB2838E0DDBC64105E8409C3C6AB768532D8164209895A5EA0F",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\assets\\activity.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FE548877E948B6CDA48CA8C75B562012FAE337FAC1DA21EA7B4186B8ADADF5B8",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\assets\\components.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C226D515FAEC53BA5D33551036922ED9D9CCE3DBCF0E0CDBCDF7B7FC68670F5B",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\assets\\sequence_общая.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "51DC35D0EB1D78AD169DC679C958C404647D1342F4F67E7026C0261FAD85CD8F",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\assets\\VM vs Container.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E102579A819842A2FDBF2AE2EFB91BEA61C125D93948BFF48ADB719AA455DB7F",
+        "Path":  "D:\\mephi\\NIR_s\\Part_1\\assets\\Классификация_инцидентов.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CA6F2D30FA85EE5D7795D45FA5272D156155E2DED366266C442C6DD48824F3E0",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\1chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EA8EE14023AC3955C6C72CA6C78CFBD521418122048951E8E72E9F0E73F3804D",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\2chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "58B4C51FA6ED73440B338DB9EAA0337F0BFB892C617DB0DAFD2773B8B7B771A3",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\3chap.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AEACC8AFACF404484D73A07D1ADE402BB07BAC8030838465C26AFE65AE7C24C8",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\6appendixes.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8641A6DC68CB15513E56F8E4D0C02E6C8FA4C77307A67973B12486BCD77F5BBB",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\CLAUDE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C8536BF6E944396D69A59E2311FE564F6DF555CC9A3FA78708914EAD17EFCD8B",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\intro.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7788FC1FA142B0110C2F7C215DCB55FFA854EE17E9C42A9CD988F716CFC1AA2A",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\main.pdf"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "700DB99EFEBCF553410FF3803841D71A48E0D2BC35B1839528E5A316A9C0DC31",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\main.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4E3A766634B88DB2B6000700E5E0F389C5A594FC0221F6462CFB6C85AB9DC18A",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\postanovka.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A0FDC039DDD2ECD93D4FF5D7B26EE897079235E6CA4BD812DA900B7C493446C3",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\references.bib"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "377FB9963ED8E02D46347082AA06A43AF0D883D5A9C612AB608C72C5778E8A64",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\table-helpers.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "489F319E3D993B8FCA23B254465E09831E76C1CAA07CF613D3ACA50CF5FA70C6",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\title-mephi.typ"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D7CA237F9188C0BE8ED65FAF9F480EAA3230638586B00859EA8A46652EBE75D8",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\attribute_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "48759B07AA9493C8A4C486AC7C7C3150CCAEC0B1581CDC18A17C90337483A61E",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\class_analysis.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7C68A978854897A0A915CE308CC9F98882C3265C3FC2DD2293A8121D6292D0AD",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\class_collect.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1AB1EBC74A803F580955C8C28E777A2330888B17DC0134C035971DC2368A1E0A",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\class_evidence.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BE05D89931F8BCCD11571AA8F8B6C97EA75C4CAACCB67210805CE94F36FF92F",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\class_rules.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B277320329E59EDDCF23F93F66E6C4052AE8D887C60059D43A17DD7DC4F2F7FC",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\collect_algorithm.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B0A7E7D9B845DC77F3D63A89F395A228FDA0D607A1A91950ED74DDD75CF0C1A9",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\correlation.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6E8B023D73FB352DF00B186405C47FC2D93F61BF405FD46859516852CA683EBF",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\detection_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FDC363B711128E7FE0FEE55897CEE3C6B7A7066D12A798EA4D8C9F5BF39FC954",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\pipeline_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ECE55E83F3C16AB2CACAFB0B9396C03B13787C9999B3E33ECF272692A7F112F4",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\prepare_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E708609A7E491D604CE42CC8DD8E65F9D8A9CF27BCF13E0AA557FACE63C71229",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\report_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DEECC7CC0630CB360515844DAB309B18DB903A91B3A9AB41BBD763925F6608A8",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\state_artifact.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B3AA77F1D3CA650F5FE9DEBB0BA4BE385548597A89FE79B780A437848A742643",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\timeline_flow.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CA387273D22EC850A722042E6C3C965F26D348E6518A2AFE4D0D0A77B03FC567",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\usecase.png"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "593978295B768608F29CDD149B1F1547F37BFC7A765AD5705207C62D8A3D4020",
+        "Path":  "D:\\mephi\\NIR_s\\Part_2\\assets\\verify_flow.png"
+    }
+]

@@ -1,0 +1,122 @@
+{
+  "local_time": "2026-11-15T22:13:12.887406+03:00",
+  "utc_time": "2026-11-15T19:13:12.888395+00:00",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "executable": "C:\\Users\\Mikle\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "python": "3.11.7 (tags/v3.11.7:fa7a6f2, Dec  4 2023, 19:24:49) [MSC v.1937 64 bit (AMD64)]",
+  "paths": {
+    "python": null,
+    "py": "C:\\Windows\\py.EXE",
+    "go": null,
+    "rustc": null,
+    "cargo": null,
+    "docker": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "wsl": "C:\\Windows\\system32\\wsl.EXE",
+    "kubectl": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\kubectl.EXE",
+    "k3s": null,
+    "kind": null,
+    "minikube": null,
+    "ssh": "C:\\Windows\\System32\\OpenSSH\\ssh.EXE",
+    "VBoxManage": null,
+    "qemu-system-x86_64": null
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\Mikle\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "Python 3.11.7\r\n",
+      "stderr": "",
+      "elapsed_s": 0.125
+    },
+    {
+      "argv": [
+        "py",
+        "-0p"
+      ],
+      "exit_code": 0,
+      "stdout": " -V:3.11 *        C:\\Users\\Mikle\\AppData\\Local\\Programs\\Python\\Python311\\python.exe\r\n -V:3.10          C:\\Users\\Mikle\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\python.exe\r\n -V:Astral/CPython3.13.15 C:\\Users\\Mikle\\AppData\\Roaming\\uv\\python\\cpython-3.13.15-windows-x86_64-none\\python.exe\r\n",
+      "stderr": "",
+      "elapsed_s": 0.5620000000017171
+    },
+    {
+      "argv": [
+        "wsl",
+        "--list",
+        "--verbose"
+      ],
+      "exit_code": 0,
+      "stdout": "  NAME              STATE           VERSION\r\n* Ubuntu            Stopped         2\r\n  kali-linux        Stopped         2\r\n  docker-desktop    Stopped         2\r\n",
+      "stderr": "",
+      "elapsed_s": 0.6090000000003783
+    },
+    {
+      "argv": [
+        "wsl",
+        "--status"
+      ],
+      "exit_code": 0,
+      "stdout": "Дистрибутив по умолчанию: Ubuntu\r\nВерсия по умолчанию: 2\r\n",
+      "stderr": "",
+      "elapsed_s": 0.3120000000017171
+    },
+    {
+      "argv": [
+        "wsl",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "Версия WSL: 2.7.12.0\r\nВерсия ядра: 6.18.33.2-2\r\nВерсия WSLg: 1.0.73.2\r\nВерсия MSRDC: 1.2.7214\r\nВерсия Direct3D: 1.611.1-81528511\r\nВерсия DXCore: 10.0.26100.1-240331-1435.ge-release\r\nВерсия Windows: 10.0.26300.9974\r\n",
+      "stderr": "",
+      "elapsed_s": 0.3899999999994179
+    },
+    {
+      "argv": [
+        "docker",
+        "version"
+      ],
+      "exit_code": 1,
+      "stdout": "Client:\n Version:           29.8.2\n API version:       1.56\n Go version:        go1.26.8\n Git commit:        7fc2dff\n Built:             Wed Sep 30 19:35:42 2026\n OS/Arch:           windows/amd64\n Context:           desktop-linux\n",
+      "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+      "elapsed_s": 0.4680000000007567
+    },
+    {
+      "argv": [
+        "docker",
+        "context",
+        "show"
+      ],
+      "exit_code": 0,
+      "stdout": "desktop-linux\n",
+      "stderr": "",
+      "elapsed_s": 0.5159999999996217
+    },
+    {
+      "argv": [
+        "kubectl",
+        "version",
+        "--client",
+        "-o",
+        "json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"clientVersion\": {\n    \"major\": \"1\",\n    \"minor\": \"36\",\n    \"gitVersion\": \"v1.36.1\",\n    \"gitCommit\": \"756939600b9a7180fc2df6550a4585b638875e67\",\n    \"gitTreeState\": \"clean\",\n    \"buildDate\": \"2026-05-12T09:54:35Z\",\n    \"goVersion\": \"go1.26.2\",\n    \"compiler\": \"gc\",\n    \"platform\": \"windows/amd64\"\n  },\n  \"kustomizeVersion\": \"v5.8.1\"\n}\n",
+      "stderr": "",
+      "elapsed_s": 0.8440000000009604
+    }
+  ],
+  "desktop_file_version": {
+    "argv": [
+      "powershell.exe",
+      "-NoProfile",
+      "-Command",
+      "(Get-Item -LiteralPath 'C:/Program Files/Docker/Docker/Docker Desktop.exe').VersionInfo | Select-Object ProductVersion,FileVersion | ConvertTo-Json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\r\n    \"ProductVersion\":  \"4.94.0.241994\",\r\n    \"FileVersion\":  \"4.94.0.241994\"\r\n}\r\n",
+    "stderr": "",
+    "elapsed_s": 4.686999999998079
+  }
+}

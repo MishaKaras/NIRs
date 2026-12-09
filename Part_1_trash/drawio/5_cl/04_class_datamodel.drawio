@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="classdiag" name="Модель данных — диаграмма классов">
+    <mxGraphModel dx="900" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="cIncident" value="IncidentClass" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="200" height="100" as="geometry"/></mxCell>
+        <mxCell id="cIncidentA" value="+ id&lt;br&gt;+ name&lt;br&gt;+ level" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cIncident"><mxGeometry x="0" y="26" width="200" height="74" as="geometry"/></mxCell>
+
+        <mxCell id="cPlaybook" value="CollectionPlaybook" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="40" y="190" width="200" height="80" as="geometry"/></mxCell>
+        <mxCell id="cPlaybookA" value="+ incidentClass&lt;br&gt;+ orderedItems" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cPlaybook"><mxGeometry x="0" y="26" width="200" height="54" as="geometry"/></mxCell>
+
+        <mxCell id="cArtType" value="ArtifactType" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="40" y="320" width="200" height="120" as="geometry"/></mxCell>
+        <mxCell id="cArtTypeA" value="+ name&lt;br&gt;+ level&lt;br&gt;+ tool&lt;br&gt;+ volatilityRank" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cArtType"><mxGeometry x="0" y="26" width="200" height="94" as="geometry"/></mxCell>
+
+        <mxCell id="cArtifact" value="Artifact" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="320" y="40" width="200" height="100" as="geometry"/></mxCell>
+        <mxCell id="cArtifactA" value="+ id&lt;br&gt;+ rawData&lt;br&gt;+ collectedAt" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cArtifact"><mxGeometry x="0" y="26" width="200" height="74" as="geometry"/></mxCell>
+
+        <mxCell id="cProv" value="ProvenanceTag" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="320" y="190" width="210" height="160" as="geometry"/></mxCell>
+        <mxCell id="cProvA" value="+ containerId&lt;br&gt;+ podUid&lt;br&gt;+ namespace&lt;br&gt;+ node&lt;br&gt;+ tool, cmd&lt;br&gt;+ timestampUTC" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cProv"><mxGeometry x="0" y="26" width="210" height="134" as="geometry"/></mxCell>
+
+        <mxCell id="cSeal" value="IntegritySeal" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="320" y="400" width="200" height="80" as="geometry"/></mxCell>
+        <mxCell id="cSealA" value="+ sha256&lt;br&gt;+ sealedAt" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cSeal"><mxGeometry x="0" y="26" width="200" height="54" as="geometry"/></mxCell>
+
+        <mxCell id="cEvent" value="NormalizedEvent" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="610" y="40" width="210" height="140" as="geometry"/></mxCell>
+        <mxCell id="cEventA" value="+ timestamp&lt;br&gt;+ subject&lt;br&gt;+ action&lt;br&gt;+ resource&lt;br&gt;+ identity" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cEvent"><mxGeometry x="0" y="26" width="210" height="114" as="geometry"/></mxCell>
+
+        <mxCell id="cTech" value="AttackTechnique" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="610" y="220" width="200" height="80" as="geometry"/></mxCell>
+        <mxCell id="cTechA" value="+ id (Txxxx)&lt;br&gt;+ name" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cTech"><mxGeometry x="0" y="26" width="200" height="54" as="geometry"/></mxCell>
+
+        <mxCell id="cIoC" value="IoCMatch" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="610" y="350" width="200" height="80" as="geometry"/></mxCell>
+        <mxCell id="cIoCA" value="+ indicator&lt;br&gt;+ event" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cIoC"><mxGeometry x="0" y="26" width="200" height="54" as="geometry"/></mxCell>
+
+        <mxCell id="cTimeline" value="TimelineEntry" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="610" y="480" width="200" height="80" as="geometry"/></mxCell>
+        <mxCell id="cTimelineA" value="+ order&lt;br&gt;+ event" style="text;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;strokeColor=none;fillColor=none;" vertex="1" parent="cTimeline"><mxGeometry x="0" y="26" width="200" height="54" as="geometry"/></mxCell>
+
+        <mxCell id="r1" value="1 — 1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="cIncident" target="cPlaybook"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r2" value="1 — *" style="endArrow=none;startArrow=diamondThin;startFill=0;html=1;rounded=0;" edge="1" parent="1" source="cPlaybook" target="cArtType"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r3" value="* — 1" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="cArtifact" target="cArtType"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r4" value="1 — 1" style="endArrow=none;startArrow=diamondThin;startFill=1;html=1;rounded=0;" edge="1" parent="1" source="cArtifact" target="cProv"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r5" value="1 — 1" style="endArrow=none;startArrow=diamondThin;startFill=1;html=1;rounded=0;" edge="1" parent="1" source="cArtifact" target="cSeal"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r6" value="1 — *" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="cArtifact" target="cEvent"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r7" value="* — 0..1" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="cEvent" target="cTech"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r8" value="1 — *" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="cEvent" target="cIoC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="r9" value="1 — *" style="endArrow=open;html=1;rounded=0;" edge="1" parent="1" source="cEvent" target="cTimeline"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

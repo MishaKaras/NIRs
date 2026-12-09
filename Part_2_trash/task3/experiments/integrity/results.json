@@ -1,0 +1,535 @@
+{
+  "environment": {
+    "local_time": "2026-11-15T22:14:38.528152+03:00",
+    "utc": "2026-11-15T19:14:38.529176+00:00",
+    "python": "3.11.7 (tags/v3.11.7:fa7a6f2, Dec  4 2023, 19:24:49) [MSC v.1937 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Mikle\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "versions": {
+      "rfc8785": "0.1.4",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4"
+    },
+    "sources": [
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+        "file": "rfc8785.txt",
+        "sha256": "63d52294eb0e3f0014174288186d388b4ddbf2c67d1ce8af1d9726eb0c3ab240",
+        "bytes": 41879
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/values.json",
+        "file": "values.input.json",
+        "sha256": "c4a041b503d6bc236036ef44db4dac499272f60fc22c40dc3b7a54870ba6f1c3",
+        "bytes": 182
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/values.json",
+        "file": "values.expected.json",
+        "sha256": "2d5e01a318d0f0879ab568c4be289c8b1f64ef8921a53c6277d5e069978baacb",
+        "bytes": 118
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/arrays.json",
+        "file": "arrays.input.json",
+        "sha256": "e503b6d71d1afa595b1c74b1016445c944cd89f90418066b23de1aeda7d17563",
+        "bytes": 62
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/arrays.json",
+        "file": "arrays.expected.json",
+        "sha256": "099601b171cafed97c333f8878d68e7f8c8f795412adb34b2fdcf0e7c7beac42",
+        "bytes": 32
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/french.json",
+        "file": "french.input.json",
+        "sha256": "03676a951cd8753ac62589f72eb2105cc782c33425418cfe1d517c111f6e5d5a",
+        "bytes": 150
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/french.json",
+        "file": "french.expected.json",
+        "sha256": "d99d0ebdcb0033cb858cfa830ae46bc0fb3309413b271f1da828c89901a27ed5",
+        "bytes": 130
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/structures.json",
+        "file": "structures.input.json",
+        "sha256": "d66893805be1784116af50af3110d08766c70a6b4aad93374723f72346e7aaa6",
+        "bytes": 138
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/structures.json",
+        "file": "structures.expected.json",
+        "sha256": "605f65004ec2db7692522a0852c22f1c989e036d547e88963d1a3143cf3195d5",
+        "bytes": 98
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/unicode.json",
+        "file": "unicode.input.json",
+        "sha256": "4621864e014d4a805a563f55b9ea20aba4a2d2dc09c7394f625496998c00702c",
+        "bytes": 39
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/unicode.json",
+        "file": "unicode.expected.json",
+        "sha256": "0d99aad92a125196ff887876643fd3206786a84ddce2cee52ba4ad256d2381d3",
+        "bytes": 30
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/input/weird.json",
+        "file": "weird.input.json",
+        "sha256": "a3a905266bd4a49a969274ea69baa14ee0c4af0ead926d6fa2b7612b4af75387",
+        "bytes": 283
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/output/weird.json",
+        "file": "weird.expected.json",
+        "sha256": "6af595a9aa80110b964b4de3f82a05fa6ae7423005019bacfa2620dddc4e94d1",
+        "bytes": 214
+      }
+    ],
+    "limitations": [
+      "Go \u0438 Rust \u043d\u0435 \u0432\u044b\u043f\u043e\u043b\u043d\u044f\u043b\u0438\u0441\u044c: toolchain \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d \u0432 PATH",
+      "HTML \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d \u043f\u043e \u0441\u0442\u0440\u043e\u043a\u0430\u043c \u0432\u044b\u0432\u043e\u0434\u0430 \u0431\u0435\u0437 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0430",
+      "\u041d\u0435\u0433\u0430\u0442\u0438\u0432\u043d\u044b\u0435 \u0442\u0435\u0441\u0442\u044b duplicates/nonfinite \u043e\u0441\u043d\u043e\u0432\u0430\u043d\u044b \u043d\u0430 \u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u0438\u044f\u0445 RFC, \u044d\u0442\u043e \u043d\u0435 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u043a\u043e\u0440\u043f\u0443\u0441"
+    ]
+  },
+  "jcs": [
+    {
+      "name": "official_values",
+      "expected": "{\"literals\":[null,true,false],\"numbers\":[333333333.3333333,1e+30,4.5,0.002,1e-27],\"string\":\"\u20ac$\\u000f\\nA'B\\\"\\\\\\\\\\\"/\"}",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "{\"literals\":[null,true,false],\"numbers\":[333333333.3333333,1e+30,4.5,0.002,1e-27],\"string\":\"\u20ac$\\u000f\\nA'B\\\"\\\\\\\\\\\"/\"}",
+      "output_hex": "7b226c69746572616c73223a5b6e756c6c2c747275652c66616c73655d2c226e756d62657273223a5b3333333333333333332e333333333333332c31652b33302c342e352c302e3030322c31652d32375d2c22737472696e67223a22e282ac245c75303030665c6e4127425c225c5c5c5c5c222f227d",
+      "passed": true
+    },
+    {
+      "name": "official_arrays",
+      "expected": "[56,{\"1\":[],\"10\":null,\"d\":true}]",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "[56,{\"1\":[],\"10\":null,\"d\":true}]",
+      "output_hex": "5b35362c7b2231223a5b5d2c223130223a6e756c6c2c2264223a747275657d5d",
+      "passed": true
+    },
+    {
+      "name": "official_french",
+      "expected": "{\"peach\":\"This sorting order\",\"p\u00e9ch\u00e9\":\"is wrong according to French\",\"p\u00eache\":\"but canonicalization MUST\",\"sin\":\"ignore locale\"}",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "{\"peach\":\"This sorting order\",\"p\u00e9ch\u00e9\":\"is wrong according to French\",\"p\u00eache\":\"but canonicalization MUST\",\"sin\":\"ignore locale\"}",
+      "output_hex": "7b227065616368223a225468697320736f7274696e67206f72646572222c2270c3a96368c3a9223a2269732077726f6e67206163636f7264696e6720746f204672656e6368222c2270c3aa636865223a226275742063616e6f6e6963616c697a6174696f6e204d555354222c2273696e223a2269676e6f7265206c6f63616c65227d",
+      "passed": true
+    },
+    {
+      "name": "official_structures",
+      "expected": "{\"\":\"empty\",\"1\":{\"\\n\":56,\"f\":{\"F\":5,\"f\":\"hi\"}},\"10\":{},\"111\":[{\"E\":\"no\",\"e\":\"yes\"}],\"A\":{},\"a\":{}}",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "{\"\":\"empty\",\"1\":{\"\\n\":56,\"f\":{\"F\":5,\"f\":\"hi\"}},\"10\":{},\"111\":[{\"E\":\"no\",\"e\":\"yes\"}],\"A\":{},\"a\":{}}",
+      "output_hex": "7b22223a22656d707479222c2231223a7b225c6e223a35362c2266223a7b2246223a352c2266223a226869227d7d2c223130223a7b7d2c22313131223a5b7b2245223a226e6f222c2265223a22796573227d5d2c2241223a7b7d2c2261223a7b7d7d",
+      "passed": true
+    },
+    {
+      "name": "official_unicode",
+      "expected": "{\"Unnormalized Unicode\":\"A\u030a\"}",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "{\"Unnormalized Unicode\":\"A\u030a\"}",
+      "output_hex": "7b22556e6e6f726d616c697a656420556e69636f6465223a2241cc8a227d",
+      "passed": true
+    },
+    {
+      "name": "official_weird",
+      "expected": "{\"\\n\":\"Newline\",\"\\r\":\"Carriage Return\",\"1\":\"One\",\"</script>\":\"Browser Challenge\",\"\u0080\":\"Control\u007f\",\"\u00f6\":\"Latin Small Letter O With Diaeresis\",\"\u20ac\":\"Euro Sign\",\"\ud83d\ude02\":\"Smiley\",\"\ufb33\":\"Hebrew Letter Dalet With Dagesh\"}",
+      "expect_rejection": false,
+      "source": "https://raw.githubusercontent.com/cyberphone/json-canonicalization/master/testdata/",
+      "output": "{\"\\n\":\"Newline\",\"\\r\":\"Carriage Return\",\"1\":\"One\",\"</script>\":\"Browser Challenge\",\"\u0080\":\"Control\u007f\",\"\u00f6\":\"Latin Small Letter O With Diaeresis\",\"\u20ac\":\"Euro Sign\",\"\ud83d\ude02\":\"Smiley\",\"\ufb33\":\"Hebrew Letter Dalet With Dagesh\"}",
+      "output_hex": "7b225c6e223a224e65776c696e65222c225c72223a2243617272696167652052657475726e222c2231223a224f6e65222c223c2f7363726970743e223a2242726f77736572204368616c6c656e6765222c22c280223a22436f6e74726f6c7f222c22c3b6223a224c6174696e20536d616c6c204c6574746572204f205769746820446961657265736973222c22e282ac223a224575726f205369676e222c22f09f9882223a22536d696c6579222c22efacb3223a22486562726577204c65747465722044616c6574205769746820446167657368227d",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_0000000000000000",
+      "expected": "0",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "0",
+      "output_hex": "30",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_8000000000000000",
+      "expected": "0",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "0",
+      "output_hex": "30",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_0000000000000001",
+      "expected": "5e-324",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "5e-324",
+      "output_hex": "35652d333234",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_8000000000000001",
+      "expected": "-5e-324",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "-5e-324",
+      "output_hex": "2d35652d333234",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_7fefffffffffffff",
+      "expected": "1.7976931348623157e+308",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "1.7976931348623157e+308",
+      "output_hex": "312e37393736393331333438363233313537652b333038",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_ffefffffffffffff",
+      "expected": "-1.7976931348623157e+308",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "-1.7976931348623157e+308",
+      "output_hex": "2d312e37393736393331333438363233313537652b333038",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_4340000000000000",
+      "expected": "9007199254740992",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "9007199254740992",
+      "output_hex": "39303037313939323534373430393932",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_c340000000000000",
+      "expected": "-9007199254740992",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "-9007199254740992",
+      "output_hex": "2d39303037313939323534373430393932",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_4430000000000000",
+      "expected": "295147905179352830000",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "295147905179352830000",
+      "output_hex": "323935313437393035313739333532383330303030",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_7fffffffffffffff",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "error": "FloatDomainError",
+      "detail": "nan is not representable in JCS",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_7ff0000000000000",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "error": "FloatDomainError",
+      "detail": "inf is not representable in JCS",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_44b52d02c7e14af5",
+      "expected": "9.999999999999997e+22",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "9.999999999999997e+22",
+      "output_hex": "392e393939393939393939393939393937652b3232",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_44b52d02c7e14af6",
+      "expected": "1e+23",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "1e+23",
+      "output_hex": "31652b3233",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_44b52d02c7e14af7",
+      "expected": "1.0000000000000001e+23",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "1.0000000000000001e+23",
+      "output_hex": "312e30303030303030303030303030303031652b3233",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_444b1ae4d6e2ef4e",
+      "expected": "999999999999999700000",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "999999999999999700000",
+      "output_hex": "393939393939393939393939393939373030303030",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_444b1ae4d6e2ef4f",
+      "expected": "999999999999999900000",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "999999999999999900000",
+      "output_hex": "393939393939393939393939393939393030303030",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_444b1ae4d6e2ef50",
+      "expected": "1e+21",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "1e+21",
+      "output_hex": "31652b3231",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_3eb0c6f7a0b5ed8c",
+      "expected": "9.999999999999997e-7",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "9.999999999999997e-7",
+      "output_hex": "392e393939393939393939393939393937652d37",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_3eb0c6f7a0b5ed8d",
+      "expected": "0.000001",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "0.000001",
+      "output_hex": "302e303030303031",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_41b3de4355555553",
+      "expected": "333333333.3333332",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "333333333.3333332",
+      "output_hex": "3333333333333333332e33333333333332",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_41b3de4355555554",
+      "expected": "333333333.33333325",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "333333333.33333325",
+      "output_hex": "3333333333333333332e3333333333333235",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_41b3de4355555555",
+      "expected": "333333333.3333333",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "333333333.3333333",
+      "output_hex": "3333333333333333332e33333333333333",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_41b3de4355555556",
+      "expected": "333333333.3333334",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "333333333.3333334",
+      "output_hex": "3333333333333333332e33333333333334",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_41b3de4355555557",
+      "expected": "333333333.33333343",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "333333333.33333343",
+      "output_hex": "3333333333333333332e3333333333333433",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_becbf647612f3696",
+      "expected": "-0.0000033333333333333333",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "-0.0000033333333333333333",
+      "output_hex": "2d302e30303030303333333333333333333333333333333333",
+      "passed": true
+    },
+    {
+      "name": "rfc_appendix_B_43143ff3c1cb0959",
+      "expected": "1424953923781206.2",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#appendix-B",
+      "output": "1424953923781206.2",
+      "output_hex": "313432343935333932333738313230362e32",
+      "passed": true
+    },
+    {
+      "name": "rfc_3_2_3_UTF16",
+      "expected": "{\"\\r\":0,\"1\":0,\"\u0080\":0,\"\u00f6\":0,\"\u20ac\":0,\"\ud83d\ude00\":0,\"\ufb33\":0}",
+      "expect_rejection": false,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt#section-3.2.3",
+      "output": "{\"\\r\":0,\"1\":0,\"\u0080\":0,\"\u00f6\":0,\"\u20ac\":0,\"\ud83d\ude00\":0,\"\ufb33\":0}",
+      "output_hex": "7b225c72223a302c2231223a302c22c280223a302c22c3b6223a302c22e282ac223a302c22f09f9880223a302c22efacb3223a307d",
+      "passed": true
+    },
+    {
+      "name": "NaN",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+      "error": "FloatDomainError",
+      "detail": "nan is not representable in JCS",
+      "passed": true
+    },
+    {
+      "name": "Infinity",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+      "error": "FloatDomainError",
+      "detail": "inf is not representable in JCS",
+      "passed": true
+    },
+    {
+      "name": "minusInfinity",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+      "error": "FloatDomainError",
+      "detail": "-inf is not representable in JCS",
+      "passed": true
+    },
+    {
+      "name": "lone_surrogate",
+      "expected": null,
+      "expect_rejection": true,
+      "source": "https://www.rfc-editor.org/rfc/rfc8785.txt",
+      "error": "CanonicalizationError",
+      "detail": "input contains non-UTF-8 codepoints",
+      "passed": true
+    }
+  ],
+  "duplicates": [
+    {
+      "input": "{\"a\":1,\"a\":2}",
+      "default_parse": {
+        "a": 2
+      },
+      "default_then_jcs": "{\"a\":2}",
+      "strict_rejected": true,
+      "strict_error": "duplicate key: a"
+    },
+    {
+      "input": "{\"a\":1,\"\\u0061\":2}",
+      "default_parse": {
+        "a": 2
+      },
+      "default_then_jcs": "{\"a\":2}",
+      "strict_rejected": true,
+      "strict_error": "duplicate key: a"
+    },
+    {
+      "input": "{\"outer\":{\"x\":1,\"x\":2}}",
+      "default_parse": {
+        "outer": {
+          "x": 2
+        }
+      },
+      "default_then_jcs": "{\"outer\":{\"x\":2}}",
+      "strict_rejected": true,
+      "strict_error": "duplicate key: x"
+    }
+  ],
+  "sorted_json_control": [
+    {
+      "name": "negative_zero",
+      "sorted_json": "-0.0",
+      "jcs": "0",
+      "differs": true
+    },
+    {
+      "name": "one",
+      "sorted_json": "1.0",
+      "jcs": "1",
+      "differs": true
+    },
+    {
+      "name": "exponent",
+      "sorted_json": "1e-06",
+      "jcs": "0.000001",
+      "differs": true
+    },
+    {
+      "name": "utf16",
+      "sorted_json": "{\"\\r\":0,\"1\":0,\"\u0080\":0,\"\u00f6\":0,\"\u20ac\":0,\"\ufb33\":0,\"\ud83d\ude00\":0}",
+      "jcs": "{\"\\r\":0,\"1\":0,\"\u0080\":0,\"\u00f6\":0,\"\u20ac\":0,\"\ud83d\ude00\":0,\"\ufb33\":0}",
+      "differs": true
+    }
+  ],
+  "html": [
+    {
+      "name": "text",
+      "input": "<img src=x onerror=alert(1)> & \"",
+      "template": "<pre>{{v}}</pre>",
+      "output": "<pre>&lt;img src=x onerror=alert(1)&gt; &amp; &#34;</pre>"
+    },
+    {
+      "name": "attribute",
+      "input": "\" onmouseover=\"alert(1)",
+      "template": "<p title=\"{{v}}\">x</p>",
+      "output": "<p title=\"&#34; onmouseover=&#34;alert(1)\">x</p>"
+    },
+    {
+      "name": "url_scheme",
+      "input": "javascript:alert(1)",
+      "template": "<a href=\"{{v}}\">x</a>",
+      "output": "<a href=\"javascript:alert(1)\">x</a>"
+    },
+    {
+      "name": "script_context",
+      "input": "\";alert(1);//",
+      "template": "<script>const v=\"{{v}}\";</script>",
+      "output": "<script>const v=\"&#34;;alert(1);//\";</script>"
+    },
+    {
+      "name": "closing_script",
+      "input": "</script><img src=x onerror=alert(1)>",
+      "template": "<script>const v={{v|tojson}};</script>",
+      "output": "<script>const v=\"\\u003c/script\\u003e\\u003cimg src=x onerror=alert(1)\\u003e\";</script>"
+    },
+    {
+      "name": "autoescape_off_control",
+      "output": "<pre><img src=x onerror=alert(1)></pre>"
+    }
+  ],
+  "streaming": {
+    "records": 10000,
+    "bytes": 258902,
+    "write_calls": 160007,
+    "sha256": "8d2232b691d56a90205a6eba5babb24debb82b3eaca204abe7de80ea55c184d5",
+    "matches_buffered": true,
+    "note": "\u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u044f \u0431\u0430\u0439\u0442\u043e\u0432; \u0440\u0430\u0441\u0445\u043e\u0434 \u043f\u0430\u043c\u044f\u0442\u0438 \u0438 \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c \u043d\u0435 \u0438\u0437\u043c\u0435\u0440\u044f\u043b\u0438\u0441\u044c, \u043e\u0431\u044a\u0435\u043a\u0442 \u0443\u0436\u0435 \u0432 \u043f\u0430\u043c\u044f\u0442\u0438"
+  }
+}

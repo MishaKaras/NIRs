@@ -1,0 +1,47 @@
+{
+  "local_time": "2026-11-15T22:13:44.204590+03:00",
+  "python": "3.11.7 (tags/v3.11.7:fa7a6f2, Dec  4 2023, 19:24:49) [MSC v.1937 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "streaming": {
+    "bytes": 16777216,
+    "block_bytes": 65536,
+    "max_read_chunk": 65536,
+    "expected": "341aacac661ccb210720bedaa9ead5d668fe5ea41a73532fc147c71e34040df1",
+    "during_write": "341aacac661ccb210720bedaa9ead5d668fe5ea41a73532fc147c71e34040df1",
+    "reread": "341aacac661ccb210720bedaa9ead5d668fe5ea41a73532fc147c71e34040df1",
+    "matches": true,
+    "finalized": true,
+    "memory_measurement": "Не измерялась; ограничен размер чтения, не RSS процесса"
+  },
+  "cancellation": {
+    "timeout_s": 0.2,
+    "timeout_observed": true,
+    "alive_after_wait_timeout": true,
+    "explicit_kill_and_wait_completed": true,
+    "returncode": 1,
+    "elapsed_after_ready_s": 0.21899999999732245,
+    "scope": "Один синтетический процесс Windows, без дерева потомков и SDK"
+  },
+  "packaging": {
+    "archive": "D:\\mephi\\NIR_s\\Part_2_trash\\task3\\experiments\\language\\sha_probe.pyz",
+    "bytes": 211,
+    "interpreter_required": true,
+    "installed_packages": false,
+    "invocation": {
+      "argv": [
+        "C:\\Users\\Mikle\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-I",
+        "-S",
+        "D:\\mephi\\NIR_s\\Part_2_trash\\task3\\experiments\\language\\sha_probe.pyz"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"sha256_abc\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\"}\r\n",
+      "stderr": "",
+      "elapsed_s": 0.3120000000017171
+    },
+    "matches": true,
+    "linux_deployment": "Не проверено: Linux-среды остановлены"
+  },
+  "benchmark": false,
+  "jcs": "Не проверено, стандартный json.dumps не считается реализацией RFC 8785"
+}

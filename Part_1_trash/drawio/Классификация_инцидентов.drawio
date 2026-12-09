@@ -1,0 +1,253 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="nk4HHReKMfbYiku8QcFn">
+    <mxGraphModel dx="1435" dy="679" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;" value="Инциденты ИБ в контейнерных средах" vertex="1">
+          <mxGeometry height="40" width="1040" x="-40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;labelBackgroundColor=none;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="Компрометация формирования и доставки образа" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="Инциденты в контейнере (runtime)" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Нарушение изоляции и компрометация узла" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Инциденты в оркестраторе" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=10;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Сетевые и ресурсные инциденты" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Компрометация целостности образа" vertex="1">
+          <mxGeometry height="20" width="200" x="-40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="digest-хэш ≠ эталон&lt;br&gt;Нетипичные файлы в слоях" vertex="1">
+          <mxGeometry height="40" width="200" x="-40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-10" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-9" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fillColor=#e1d5e7;strokeColor=#9673a6;" target="1sJd7YUk7JXNYBaPgbSW-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="180" as="sourcePoint" />
+            <mxPoint x="170" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Использование уязвимого образа" vertex="1">
+          <mxGeometry height="20" width="200" x="-40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;CVE ≥ 7.0 в SBOM&lt;/div&gt;Устаревшие пакеты ОС / runtime" vertex="1">
+          <mxGeometry height="40" width="200" x="-40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-14" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-13" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fillColor=#e1d5e7;strokeColor=#9673a6;" target="1sJd7YUk7JXNYBaPgbSW-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="250" as="sourcePoint" />
+            <mxPoint x="170" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Компрометация зависимостей" vertex="1">
+          <mxGeometry height="20" width="200" x="-40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Typosquatting пакета&lt;br&gt;Нетипичная версия в lock-файле&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Подозрительные файлы после установки&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="-40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-18" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-17" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fillColor=#e1d5e7;strokeColor=#9673a6;" target="1sJd7YUk7JXNYBaPgbSW-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="320" as="sourcePoint" />
+            <mxPoint x="170" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Компрометация CI/CD-пайплайна" vertex="1">
+          <mxGeometry height="20" width="200" x="-40" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;curl/bash в Dockerfile&lt;br&gt;секреты в слоях образа&lt;/div&gt;&lt;div&gt;публикация от неизвестного runner&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="-40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-22" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-21" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#e1d5e7;strokeColor=#9673a6;" target="1sJd7YUk7JXNYBaPgbSW-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="390" as="sourcePoint" />
+            <mxPoint x="170" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="70" width="200" x="170" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Несанкционированное выполнение команд" vertex="1">
+          <mxGeometry height="30" width="200" x="170" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;bash дочерним процессом веб-сервера&lt;/div&gt;&lt;div&gt;wget/curl изнутри&lt;/div&gt;&lt;div&gt;exec нештатным субъектом&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="170" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-26" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-25" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" target="1sJd7YUk7JXNYBaPgbSW-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="180" as="sourcePoint" />
+            <mxPoint x="380" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Модификация ФС и персистентность" vertex="1">
+          <mxGeometry height="20" width="200" x="170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;Записи в /etc/crontab, .bashrc&lt;/div&gt;&lt;div&gt;Новые исполняемые файлы в upperdir&lt;/div&gt;&lt;div&gt;backdoor-процессы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="170" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-30" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-29" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" target="1sJd7YUk7JXNYBaPgbSW-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="260" as="sourcePoint" />
+            <mxPoint x="380" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="170" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Эксфильтрация и C2" vertex="1">
+          <mxGeometry height="20" width="200" x="170" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;Аномальный трафик&lt;/div&gt;&lt;div&gt;Исходящие соединения на нестандартные порты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="170" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-34" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-33" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" target="1sJd7YUk7JXNYBaPgbSW-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="330" as="sourcePoint" />
+            <mxPoint x="380" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Побег через мисконфигурацию" vertex="1">
+          <mxGeometry height="20" width="200" x="380" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;--privileged; CAP_SYS_ADMIN; hostPID;&lt;/div&gt;&lt;div&gt;монтирование /var/run/docker.sock&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="380" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-38" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-37" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#fad7ac;strokeColor=#b46504;" target="1sJd7YUk7JXNYBaPgbSW-36" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="180" as="sourcePoint" />
+            <mxPoint x="590" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="380" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Эксплуатация уязвимости ядра / runc" vertex="1">
+          <mxGeometry height="20" width="200" x="380" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Эксплуатация CVE; аномальные syscall unshare, clone, mount; сбой runtime" vertex="1">
+          <mxGeometry height="40" width="200" x="380" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-42" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-41" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#fad7ac;strokeColor=#b46504;" target="1sJd7YUk7JXNYBaPgbSW-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="250" as="sourcePoint" />
+            <mxPoint x="590" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#fad7ac;strokeColor=#b46504;" value="" vertex="1">
+          <mxGeometry height="70" width="200" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Злоупотребление монтированием томов" vertex="1">
+          <mxGeometry height="30" width="200" x="380" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Эксплуатация CVE; аномальные syscall unshare, clone, mount; сбой runtime" vertex="1">
+          <mxGeometry height="40" width="200" x="380" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-46" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-45" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#fad7ac;strokeColor=#b46504;" target="1sJd7YUk7JXNYBaPgbSW-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="320" as="sourcePoint" />
+            <mxPoint x="590" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Злоупотребление API и RBAC" vertex="1">
+          <mxGeometry height="20" width="200" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="&lt;div&gt;Неизвестные SA-токены&lt;/div&gt;&lt;div&gt;ClusterRoleBinding; list secrets&lt;br&gt;Привилегированные Pod&#39;ы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="590" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-50" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-49" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#b1ddf0;strokeColor=#10739e;" target="1sJd7YUk7JXNYBaPgbSW-48" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="180" as="sourcePoint" />
+            <mxPoint x="800" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Нарушение политики допуска" vertex="1">
+          <mxGeometry height="20" width="200" x="590" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Образ без подписи&lt;br&gt;Запуск из недоверенного реестра" vertex="1">
+          <mxGeometry height="40" width="200" x="590" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-54" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-53" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#b1ddf0;strokeColor=#10739e;" target="1sJd7YUk7JXNYBaPgbSW-52" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="250" as="sourcePoint" />
+            <mxPoint x="800" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Компрометация etcd" vertex="1">
+          <mxGeometry height="20" width="200" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Несанкционированное чтение/запись ключей вне API-сервера" vertex="1">
+          <mxGeometry height="40" width="200" x="590" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-58" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-57" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#b1ddf0;strokeColor=#10739e;" target="1sJd7YUk7JXNYBaPgbSW-56" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="320" as="sourcePoint" />
+            <mxPoint x="800" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Латеральное перемещение" vertex="1">
+          <mxGeometry height="20" width="200" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Сканирование портов в кластере&lt;div&gt;Обращение по ClusterIP&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="800" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-62" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-61" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" target="1sJd7YUk7JXNYBaPgbSW-60" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="180" as="sourcePoint" />
+            <mxPoint x="1010" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="60" width="200" x="800" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontStyle=1" value="Злоупотребление ресурсами" vertex="1">
+          <mxGeometry height="20" width="200" x="800" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="Большая загрузка CPU/GPU&lt;div&gt;DNS-запросы к mining pool&lt;/div&gt;&lt;div&gt;Аномальное масштабирование Pod&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="200" x="800" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="1sJd7YUk7JXNYBaPgbSW-66" edge="1" parent="1" source="1sJd7YUk7JXNYBaPgbSW-65" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" target="1sJd7YUk7JXNYBaPgbSW-64" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="960" y="250" as="sourcePoint" />
+            <mxPoint x="1010" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
