@@ -1,0 +1,31 @@
+# Параметры единственной лабораторной ВМ. Запускать через lab.ps1.
+Vagrant.configure("2") do |config|
+  config.vm.box = "nir/ubuntu-24.04"
+  config.vm.box_version = "20261017.0"
+  config.vm.box_architecture = "amd64"
+  config.vm.box_url = File.expand_path("../.local/official-box-metadata.json", __dir__)
+  config.vm.box_check_update = false
+  config.vm.hostname = "nir-forensics"
+  config.vm.boot_timeout = 600
+  config.vm.synced_folder ".", "/vagrant", disabled: true
+  config.vm.network "forwarded_port", guest: 22, host: 22242,
+    host_ip: "127.0.0.1", id: "ssh", auto_correct: false
+  config.vm.disk :disk, size: "80GB", primary: true
+  # ISO создаётся prepare-seed.ps1 средствами Windows, без oscdimg/ADK.
+  provision_marker = File.expand_path(
+    "../.local/vagrant/machines/default/virtualbox/action_provision", __dir__)
+  unless File.exist?(provision_marker)
+    config.vm.disk :dvd, name: "nir-cloud-init",
+      file: File.expand_path("../.local/cloud-init.iso", __dir__)
+  end
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.name = "nir-forensics"
+    vb.gui = false
+    vb.cpus = 4
+    vb.memory = 8192
+    vb.check_guest_additions = false
+  end
+
+  config.vm.provision "shell", path: "scripts/base.sh", privileged: true
+end

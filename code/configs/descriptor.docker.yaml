@@ -1,0 +1,7 @@
+format_version: "1"
+scope:
+  node: nir-forensics
+incident_types: []
+storage: /srv/nir-evidence
+access:
+  docker_socket: /var/run/docker.sock

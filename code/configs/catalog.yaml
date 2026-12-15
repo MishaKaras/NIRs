@@ -1,0 +1,160 @@
+format_version: "1"
+artifact_types:
+  - id: host.proc
+    level: host
+    granularity: node
+    source: /proc
+    collector: host-proc
+    normalizer: host-proc
+    volatility_rank: 1
+    platforms: [docker, k3s]
+    privileges: [root]
+    alternatives: [{capabilities: [], privileges: []}]
+    timeout_seconds: 15
+  - id: ctr.net
+    level: container
+    granularity: container
+    source: /proc/PID/net
+    collector: container-net
+    volatility_rank: 1
+    platforms: [docker, k3s]
+    privileges: [root]
+    alternatives:
+      - capabilities: [docker]
+        privileges: [runtime_socket]
+      - capabilities: [cri]
+        privileges: [runtime_socket]
+    timeout_seconds: 10
+  - id: ctr.upper
+    level: container
+    granularity: container
+    source: runtime/upperdir
+    collector: container-upper
+    volatility_rank: 3
+    platforms: [docker, k3s]
+    privileges: [root]
+    alternatives:
+      - capabilities: [docker]
+        privileges: [runtime_socket]
+      - capabilities: [cri]
+        privileges: [runtime_socket]
+    timeout_seconds: 300
+  - id: ctr.inspect
+    level: container
+    granularity: container
+    source: runtime/container-status
+    collector: container-inspect
+    normalizer: container-inspect
+    volatility_rank: 5
+    platforms: [docker, k3s]
+    privileges: []
+    alternatives:
+      - capabilities: [docker]
+        privileges: [runtime_socket]
+      - capabilities: [cri]
+        privileges: [runtime_socket]
+    timeout_seconds: 15
+  - id: pod.spec
+    level: orchestrator
+    granularity: pod
+    source: kubernetes/pods
+    collector: pod-spec
+    normalizer: pod-spec
+    volatility_rank: 5
+    platforms: [k3s]
+    privileges: [k8s_get]
+    alternatives: [{capabilities: [k8s_api], privileges: []}]
+    timeout_seconds: 15
+  - id: ctr.logs
+    level: container
+    granularity: container
+    source: runtime/log-path-and-rotations
+    collector: container-logs
+    normalizer: container-logs
+    volatility_rank: 6
+    platforms: [docker, k3s]
+    privileges: [root]
+    alternatives:
+      - capabilities: [docker]
+        privileges: [runtime_socket]
+      - capabilities: [cri]
+        privileges: [runtime_socket]
+    timeout_seconds: 60
+  - id: k8s.events
+    level: orchestrator
+    granularity: cluster
+    source: kubernetes/events.k8s.io
+    collector: kubernetes-events
+    normalizer: kubernetes-events
+    volatility_rank: 7
+    platforms: [k3s]
+    privileges: [k8s_list]
+    alternatives: [{capabilities: [k8s_api], privileges: []}]
+    timeout_seconds: 30
+  - id: host.audit
+    level: host
+    granularity: node
+    source: /var/log/audit/audit.log
+    collector: host-audit
+    normalizer: host-audit-exec
+    volatility_rank: 9
+    platforms: [docker, k3s]
+    privileges: [root]
+    alternatives: [{capabilities: [auditd], privileges: []}]
+    timeout_seconds: 60
+  - id: k8s.audit
+    level: orchestrator
+    granularity: node
+    source: /var/lib/rancher/k3s/server/logs/audit.log
+    collector: kubernetes-audit
+    normalizer: kubernetes-audit
+    volatility_rank: 10
+    platforms: [k3s]
+    privileges: [root]
+    alternatives: [{capabilities: [k8s_audit], privileges: []}]
+    timeout_seconds: 60
+  - id: net.dns
+    level: network
+    granularity: cluster
+    source: kubernetes/coredns-cri-log
+    collector: coredns-log
+    normalizer: coredns-log
+    volatility_rank: 11
+    platforms: [k3s]
+    privileges: [root]
+    alternatives: [{capabilities: [dns_log, cri], privileges: [runtime_socket]}]
+    timeout_seconds: 60
+  - id: img.meta
+    level: image
+    granularity: image
+    source: runtime/local-image-documents
+    collector: image-metadata
+    volatility_rank: 13
+    platforms: [docker, k3s]
+    privileges: []
+    alternatives:
+      - capabilities: [docker]
+        privileges: [runtime_socket]
+      - capabilities: [cri]
+        privileges: [runtime_socket]
+    timeout_seconds: 30
+  - id: img.registry
+    level: image
+    granularity: image
+    source: registry/oci-documents
+    collector: image-registry
+    volatility_rank: 13
+    platforms: [docker, k3s]
+    privileges: []
+    alternatives: [{capabilities: [registry], privileges: []}]
+    timeout_seconds: 60
+  - id: k8s.objects
+    level: orchestrator
+    granularity: cluster
+    source: kubernetes/rbac-serviceaccounts-workloads-secret-metadata
+    collector: kubernetes-objects
+    volatility_rank: 14
+    platforms: [k3s]
+    privileges: [k8s_list]
+    alternatives: [{capabilities: [k8s_api], privileges: []}]
+    timeout_seconds: 60

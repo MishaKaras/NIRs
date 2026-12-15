@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сессия {{.SessionID}} · Отчёт</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:2rem 4%;font:16px/1.5 system-ui,sans-serif;color:#182f43;background:#f6f8fb;overflow-wrap:anywhere}
+header,section{padding:1.2rem 1.6rem;background:white;border:1px solid #d7e1ec;margin:1rem 0;border-radius:10px}
+header{background:#112c43;color:#fff}header a{color:#a8ebdb}nav{display:flex;gap:1em;flex-wrap:wrap}
+a{color:#165a83}h1,h2,h3{line-height:1.2;margin:.5rem 0 1rem}h2{font-size:1.32rem}h3{font-size:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+strong{display:block;color:#086456;font-size:1.3rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.92rem}
+td,th{padding:.55rem;text-align:left;vertical-align:top;border-bottom:1px solid #dce3ec}th{background:#eef4fa}
+summary{cursor:pointer;color:#164c71;padding:.5rem 0}
+pre,code{font:13px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{background:#f1f5f8;padding:1rem}article{border-top:1px solid #d7e1ec;padding:.75rem 0}
+:target{background:#fff3c9}.muted{color:#466175}small{display:block}
+@media(max-width:650px){body{padding:.4rem;font-size:14px}header,section{padding:.7rem}td,th{padding:.25rem;font-size:12px}}
+</style></head><body>
+<header><small>НИР №2 · {{.Environment.Platform}} · {{.Environment.NodeID}}</small>
+<h1>Анализ контейнерной среды</h1><p>Сессия <code>{{.SessionID}}</code></p>
+<nav><a href="#find">Находки ({{len .Findings}})</a><a href="#time">Шкала UTC ({{len .Timeline}})</a><a href="#art">Артефакты ({{len .Artifacts}})</a><a href="#roots">Целостность</a></nav></header>
+<section><h2>Выполнение процедур</h2>
+<div class="grid"><div>Выполненные задачи · cov<strong>{{ratio .Coverage}}</strong>Результаты с проверенным хешем среди всех выбранных задач.</div>
+<div>Атрибуция · α<strong>{{ratio .Attribution}}</strong>Однозначная связь с контейнером среди событий контейнера и хоста.</div></div>
+<p class="muted">Показатели не измеряют полноту доказательной базы или точность корреляции.</p>
+<details><summary>По уровням и причинам пропуска</summary>
+{{range $k,$v:=.CoverageByLevel}}<p>{{$k}} · {{ratio $v}}</p>{{end}}
+{{range $k,$v:=.CoverageByReason}}<p>{{$k}} · {{$v}}</p>{{else}}Нет невыполненных задач.{{end}}</details>
+<details><summary>Дескриптор, область, возможности узла и задачи</summary><pre>{{dump .Descriptor}}
+{{dump .Environment}}
+{{dump .Tasks}}
+{{dump .ExcludedTypes}}</pre></details></section>
+<section><h2>Ограничения</h2><ul>{{range .Limitations}}<li>{{.}}</li>{{end}}</ul></section>
+<section id="find"><h2>Проверка правил</h2>
+<table><thead><tr><th>Правило</th><th>Совпало</th><th>Не совпало</th><th>Неизвестно</th></tr></thead><tbody>
+{{range .Evaluations}}<tr><td>{{.RuleID}}</td><td>{{.Matches}}</td><td>{{.Negative}}</td><td>{{.Unknown}}{{if .UnknownExamples}}<details><summary>Примеры</summary>{{range .UnknownExamples}}<code>{{.}}</code><br>{{end}}</details>{{end}}</td></tr>{{end}}</tbody></table>
+<details><summary>Условия, критичность и техники</summary><pre>{{dump .Rules}}</pre></details>
+{{range .Findings}}<article><h3>{{.ID}} · {{.RuleID}}</h3>
+{{if .From}}{{utc .From}}{{end}} <code>{{.Target}}</code>
+<pre>{{dump .Evidence}}</pre>
+{{range .EventIDs}}<a href="#e-{{.}}">Событие {{.}}</a><br>{{end}}
+{{range .SourceArtifacts}}<a href="#a-{{.}}">Артефакт и SHA-256 · {{.}}</a>{{end}}</article>
+{{else}}<p>Совпадений не зарегистрировано.</p>{{end}}</section>
+<section id="time"><h2>Временная шкала UTC</h2>
+{{range pages}}<details><summary>{{utc (index . 0).Time}} … {{utc (last .).Time}} · {{len .}} записей</summary>
+{{range .}}<article id="e-{{.ID}}"><b>{{utc .Time}} · {{.Action}}</b> {{.Subject}} {{.Object}}
+<small>{{.Level}} · {{.TimeQuality}} · {{.Attribution.Status}} {{if .Attribution.ContainerID}}{{.Attribution.ContainerID}}{{end}}
+{{with index .IDs "pod_uid"}} · UID пода {{.}}{{end}}</small>
+{{with detail .}}<pre>{{.}}</pre>{{end}}
+<a href="#a-{{.SourceArtifactID}}">{{position .}}</a> · {{.OriginalTime}}</article>{{end}}</details>{{else}}Нет событий.{{end}}</section>
+<section id="art"><h2>Артефакты и происхождение</h2>
+{{range .Artifacts}}<article id="a-{{.ID}}"><b>{{.TypeID}} · {{.Integrity.Status}}</b> · {{.Size}} байт
+<small>{{.ID}} · {{.Provenance.Source}}</small><code>SHA-256 {{.SHA256}}</code>
+<details><summary>Метаданные и проверка</summary><pre>{{dump .}}</pre></details></article>{{end}}</section>
+<section id="roots"><h2>Целостность и журнал хранения</h2>
+Сбор<pre>{{dump .CollectionRoot}}</pre>Анализ<pre>{{dump .AnalysisRoot}}</pre>Проверено перед выпуском отчёта<pre>{{dump .VerifiedRoot}}</pre>
+Производный JSON анализа<pre>{{dump .Analysis}}</pre>
+<details><summary>Журнал хранения</summary><pre>{{dump .Custody}}</pre></details>
+<p>Хеши обоих отчётов входят в следующий корень манифеста, сохранённый отдельно.</p></section>
+</body></html>

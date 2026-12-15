@@ -1,0 +1,11 @@
+# Сценарии передаются в Linux без преобразования окончаний строк.
+*.go text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+go.mod text eol=lf
+go.sum text eol=lf
+*.sh text eol=lf
+*.env text eol=lf
+Vagrantfile text eol=lf

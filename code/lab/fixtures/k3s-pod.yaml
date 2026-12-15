@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: fixture
+  namespace: nir-p2
+  labels:
+    nir.lab: p2
+spec:
+  restartPolicy: Never
+  containers:
+    - name: first
+      image: docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+      command: [sh, /fixture/entrypoint.sh]
+      volumeMounts:
+        - name: script
+          mountPath: /fixture
+          readOnly: true
+    - name: second
+      image: docker.io/library/alpine@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+      command: [sh, /fixture/entrypoint.sh]
+      volumeMounts:
+        - name: script
+          mountPath: /fixture
+          readOnly: true
+  volumes:
+    - name: script
+      configMap:
+        name: fixture-script

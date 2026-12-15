@@ -1,0 +1,10 @@
+{
+  "box_name": "nir/ubuntu-24.04",
+  "box_version": "20261017.0",
+  "architecture": "amd64",
+  "ova_url": "https://cloud-images.ubuntu.com/noble/20261017/noble-server-cloudimg-amd64.ova",
+  "ova_sha256": "ce599f89777c6eaa1a3156698f004b7938dcc16680132d5f10da1269770e74a2",
+  "checksums_url": "https://cloud-images.ubuntu.com/noble/20261017/SHA256SUMS",
+  "ovf_member": "ubuntu-noble-24.04-cloudimg.ovf",
+  "disk_member": "ubuntu-noble-24.04-cloudimg.vmdk"
+}

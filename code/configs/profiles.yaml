@@ -1,0 +1,13 @@
+format_version: "1"
+base: [host.proc, ctr.inspect, pod.spec, k8s.events]
+profiles:
+  - incident_type: image
+    artifact_types: [img.meta, img.registry, ctr.upper]
+  - incident_type: runtime
+    artifact_types: [ctr.net, ctr.upper, ctr.logs, host.audit, k8s.audit, net.dns]
+  - incident_type: escape
+    artifact_types: [ctr.net, ctr.upper, host.audit, k8s.audit, k8s.objects]
+  - incident_type: control_plane
+    artifact_types: [k8s.audit, k8s.objects]
+  - incident_type: network
+    artifact_types: [ctr.net, ctr.logs, net.dns]

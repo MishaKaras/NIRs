@@ -1,0 +1,6 @@
+{
+  "storage-driver": "overlay2",
+  "features": {"containerd-snapshotter": false},
+  "log-driver": "json-file",
+  "log-opts": {"max-size": "1m", "max-file": "3", "compress": "false"}
+}

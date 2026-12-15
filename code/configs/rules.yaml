@@ -1,0 +1,20 @@
+format_version: "1"
+rules:
+  - id: privileged-container
+    incident_types: [escape]
+    kind: static
+    condition:
+      field: configuration.privileged
+      op: eq
+      value: true
+    severity: high
+    technique: T1611
+  - id: kubernetes-exec
+    incident_types: [runtime, control_plane]
+    kind: event
+    condition:
+      field: event.action
+      op: eq
+      value: pods/exec
+    severity: medium
+    technique: T1609

@@ -1,0 +1,15 @@
+write-kubeconfig-mode: "0600"
+snapshotter: overlayfs
+disable:
+  - traefik
+  - servicelb
+  - metrics-server
+kube-apiserver-arg:
+  - audit-policy-file=/etc/rancher/k3s/audit-policy.yaml
+  - audit-log-path=/var/lib/rancher/k3s/server/logs/audit.log
+  - audit-log-maxage=7
+  - audit-log-maxbackup=3
+  - audit-log-maxsize=5
+kubelet-arg:
+  - container-log-max-size=16Ki
+  - container-log-max-files=3

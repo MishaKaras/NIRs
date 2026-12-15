@@ -1,0 +1,546 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Отчёт nirctl 0.6.0-p9",
+  "definitions": {
+    "root": {
+      "type": "object",
+      "required": [
+        "seq",
+        "root"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "root": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ratio": {
+      "type": "object",
+      "required": [
+        "numerator",
+        "denominator",
+        "value"
+      ],
+      "properties": {
+        "numerator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "denominator": {
+            "const": 0
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "numerator": {
+            "const": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "value": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "format_version",
+    "session_id",
+    "descriptor",
+    "environment",
+    "tasks",
+    "excluded_types",
+    "custody",
+    "artifacts",
+    "timeline",
+    "findings",
+    "evaluations",
+    "rules",
+    "coverage",
+    "coverage_by_level",
+    "coverage_by_reason",
+    "attribution",
+    "analysis",
+    "analysis_root",
+    "collection_root",
+    "verified_root",
+    "limitations"
+  ],
+  "properties": {
+    "format_version": {
+      "const": "1"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "descriptor": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "incident_types",
+        "scope",
+        "storage"
+      ],
+      "properties": {
+        "format_version": {
+          "type": "string"
+        },
+        "incident_types": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "kube_audit_level": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "object"
+        },
+        "storage": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "platform",
+        "node_id",
+        "boot_id",
+        "capabilities",
+        "objects",
+        "time_reference"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "docker",
+            "k3s"
+          ]
+        },
+        "node_id": {
+          "type": "string"
+        },
+        "boot_id": {
+          "type": "string"
+        },
+        "capabilities": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "objects": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "time_reference": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "type_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "type_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "excluded_types": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "custody": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "task_id",
+          "type_id",
+          "sha256",
+          "provenance",
+          "integrity",
+          "size",
+          "raw_ref"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "task_id": {
+            "type": "string"
+          },
+          "type_id": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "provenance": {
+            "type": "object",
+            "required": [
+              "source",
+              "representation",
+              "context"
+            ],
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "representation": {
+                "type": "string"
+              },
+              "context": {
+                "type": "object"
+              }
+            },
+            "additionalProperties": true
+          },
+          "integrity": {
+            "type": "object",
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "verified",
+                  "corrupted"
+                ]
+              }
+            },
+            "additionalProperties": true
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "raw_ref": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source_artifact_id",
+          "source_position",
+          "original_time",
+          "time",
+          "time_quality",
+          "level",
+          "action",
+          "subject",
+          "object",
+          "ids",
+          "attributes",
+          "attribution"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source_artifact_id": {
+            "type": "string"
+          },
+          "source_position": {
+            "type": "object"
+          },
+          "original_time": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string",
+            "pattern": "Z$"
+          },
+          "time_quality": {
+            "enum": [
+              "exact",
+              "derived",
+              "collected"
+            ]
+          },
+          "level": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "object": {
+            "type": "string"
+          },
+          "ids": {
+            "type": "object"
+          },
+          "attributes": {
+            "type": "object"
+          },
+          "attribution": {
+            "type": "object",
+            "required": [
+              "status",
+              "candidates"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "unique",
+                  "ambiguous",
+                  "unresolved"
+                ]
+              },
+              "candidates": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rule_id",
+          "target",
+          "evidence",
+          "event_ids",
+          "source_artifacts"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rule_id": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "object"
+          },
+          "event_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_artifacts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rule_id",
+          "matches",
+          "negative",
+          "unknown"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string"
+          },
+          "matches": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "negative": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unknown": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "rules": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "rules"
+      ],
+      "properties": {
+        "format_version": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "condition",
+              "severity",
+              "technique"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "static",
+                  "event"
+                ]
+              },
+              "condition": {
+                "type": "object"
+              },
+              "severity": {
+                "type": "string"
+              },
+              "technique": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "$ref": "#/definitions/ratio"
+    },
+    "coverage_by_level": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/ratio"
+      }
+    },
+    "coverage_by_reason": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "attribution": {
+      "$ref": "#/definitions/ratio"
+    },
+    "analysis": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "analysis_root": {
+      "$ref": "#/definitions/root"
+    },
+    "collection_root": {
+      "$ref": "#/definitions/root"
+    },
+    "verified_root": {
+      "$ref": "#/definitions/root"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

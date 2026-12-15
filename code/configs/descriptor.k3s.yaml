@@ -1,0 +1,11 @@
+format_version: "1"
+scope:
+  namespace: nir-p2
+  primary:
+    pod: fixture
+incident_types: [runtime, escape]
+storage: /srv/nir-evidence
+kube_audit_level: Metadata
+access:
+  kubeconfig: /etc/forensics/reader.kubeconfig
+  containerd_socket: /run/k3s/containerd/containerd.sock
