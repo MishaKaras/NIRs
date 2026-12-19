@@ -2,19 +2,25 @@ package dockercollect
 
 import (
 	"context"
+	"crypto/sha256"
 	"encoding/json"
+	"errors"
+	"fmt"
 	"io"
 	"net/http"
 	"net/http/httptest"
+	"nir.local/forensics/internal/integrity"
 	"os"
 	"os/exec"
 	"path/filepath"
+	"slices"
 	"strings"
 	"testing"
 	"time"
 
 	"nir.local/forensics/internal/config"
 	"nir.local/forensics/internal/model"
+	"nir.local/forensics/internal/storage"
 )
 
 type roundTrip func(*http.Request) (*http.Response, error)
@@ -34,8 +40,26 @@ func inputs(t *testing.T, id string) (model.CollectionDescriptor, model.Catalog,
 	return model.CollectionDescriptor{FormatVersion: "1", IncidentTypes: []model.IncidentClass{model.NetworkIncident}, Scope: model.ScopeExpr{Container: &id}, Storage: t.TempDir()}, c, p
 }
 
+// Метка снимается у клиента в момент возврата из зависшего Read.
+// Несколько задач читают один URL, поэтому различаем их по сроку контекста.
+type timedBody struct {
+	io.ReadCloser
+	ctx    context.Context
+	record func(time.Time, time.Time)
+}
+
+func (b timedBody) Read(p []byte) (int, error) {
+	n, err := b.ReadCloser.Read(p)
+	if err != nil && errors.Is(b.ctx.Err(), context.DeadlineExceeded) {
+		deadline, _ := b.ctx.Deadline()
+		b.record(deadline, time.Now())
+	}
+	return n, err
+}
+
 func TestSlowDockerBody(t *testing.T) {
-	type observation struct{ begin, end time.Time }
+	const partial = `{"Id":"partial`
+	type observation struct{ deadline, end time.Time }
 	cancelled := make(chan observation, 16)
 	id := strings.Repeat("a", 64)
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -43,16 +67,9 @@ func TestSlowDockerBody(t *testing.T) {
 			io.WriteString(w, "[{\"Id\":\""+id+"\"}]")
 			return
 		}
-		begin := time.Now()
-		w.WriteHeader(200)
+		io.WriteString(w, partial)
 		w.(http.Flusher).Flush()
 		<-r.Context().Done()
-		if strings.HasSuffix(r.URL.Path, "/json") {
-			select {
-			case cancelled <- observation{begin, time.Now()}:
-			default:
-			}
-		}
 	}))
 	defer srv.Close()
 	client := srv.Client()
@@ -60,7 +77,11 @@ func TestSlowDockerBody(t *testing.T) {
 	client.Transport = roundTrip(func(r *http.Request) (*http.Response, error) {
 		r = r.Clone(r.Context())
 		r.URL.Host = strings.TrimPrefix(srv.URL, "http://")
-		return transport.RoundTrip(r)
+		response, err := transport.RoundTrip(r)
+		if err == nil && r.URL.Path == "/containers/"+id+"/json" {
+			response.Body = timedBody{response.Body, r.Context(), func(deadline, end time.Time) { cancelled <- observation{deadline, end} }}
+		}
+		return response, err
 	})
 	d, c, p := inputs(t, id)
 	for i := range c.ArtifactTypes {
@@ -68,7 +89,22 @@ func TestSlowDockerBody(t *testing.T) {
 	}
 	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
-	res, err := collect(ctx, engine{client}, d, c, p, "test", DefaultWorkers)
+	e := engine{client}
+	env, primary, err := discover(ctx, e, d)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var finished time.Time
+	// Фиксируем возврат штатного исполнителя после сохранения и проверки,
+	// до того как координатор получит результат и запустит следующий ранг.
+	run := func(ctx context.Context, s *storage.Session, task model.CollectionTask, env model.Environment, a model.ArtifactType) (bool, error) {
+		failed, err := execute(ctx, e, s, task, env, a, "test")
+		if task.TypeID == "ctr.inspect" {
+			finished = time.Now()
+		}
+		return failed, err
+	}
+	res, err := collectPlan(ctx, d, c, p, env, primary, DefaultWorkers, map[model.Privilege]bool{model.RuntimeSocket: true}, nil, run)
 	if err != nil || res.Failed < 1 {
 		t.Fatalf("%+v %v", res, err)
 	}
@@ -84,6 +120,7 @@ func TestSlowDockerBody(t *testing.T) {
 		t.Fatal(err)
 	}
 	var failed, next *model.CollectionTask
+	var saved *model.Artifact
 	for {
 		var entry struct{ Payload model.ManifestPayload }
 		if err = dec.Decode(&entry); err == io.EOF {
@@ -91,6 +128,9 @@ func TestSlowDockerBody(t *testing.T) {
 		}
 		if err != nil {
 			t.Fatal(err)
+		}
+		if a := entry.Payload.Artifact; a != nil && a.TypeID == "ctr.inspect" {
+			saved = a
 		}
 		task := entry.Payload.Task
 		if task == nil {
@@ -106,30 +146,42 @@ func TestSlowDockerBody(t *testing.T) {
 	if failed == nil || failed.Reason != "истёк таймаут задачи" || failed.StartedAt == nil || failed.EndedAt == nil {
 		t.Fatalf("не подтверждён таймаут inspect: %+v", failed)
 	}
-	// Другие задачи также запрашивают /json. Выбираем по началу запроса
-	// внутри интервала inspect, даже если сервер увидел отмену позже.
-	wait := time.After(time.Second)
+	if saved == nil || failed.ArtifactID == nil || *failed.ArtifactID != saved.ID || saved.Status != model.Failed || saved.Provenance.Consistency == nil || saved.Provenance.Consistency.Status != "incomplete" {
+		t.Fatal("нет связи с неполным артефактом")
+	}
+	raw, err := os.ReadFile(filepath.Join(res.Session, saved.RawRef))
+	if err != nil || string(raw) != partial || saved.SHA256 != fmt.Sprintf("%x", sha256.Sum256([]byte(partial))) {
+		t.Fatalf("нарушена сохранность фрагмента: %q, %v", raw, err)
+	}
+	trusted, err := integrity.LoadTrustedRoot(res.Session, res.RootFile)
+	if err != nil {
+		t.Fatal(err)
+	}
+	verified, err := integrity.Verify(context.Background(), res.Session, trusted, false)
+	if !errors.Is(err, integrity.ErrIncomplete) || errors.Is(err, integrity.ErrArtifacts) || !verified.ManifestOK || !verified.CustodyOK || len(verified.Pending) != 0 || !slices.Contains(verified.IncompleteArtifacts, saved.ID) || verified.Artifacts[saved.ID].Status != model.IntegrityOK {
+		t.Fatalf("нарушена проверка сессии: %+v, %v", verified, err)
+	}
+	deadline := failed.StartedAt.Add(time.Second)
 	var at time.Time
-	for at.IsZero() {
-		select {
-		case obs := <-cancelled:
-			if !obs.begin.Before(*failed.StartedAt) && !obs.begin.After(*failed.EndedAt) {
-				at = obs.end
-			}
-		case <-wait:
-			t.Fatal("нет подтверждения отмены HTTP для inspect")
+	for len(cancelled) > 0 {
+		obs := <-cancelled
+		if obs.deadline.Equal(deadline) {
+			at = obs.end
 		}
 	}
-	t.Logf("от начала inspect до отмены HTTP %v, конец записи артефакта относительно отмены %v", at.Sub(*failed.StartedAt), failed.EndedAt.Sub(at))
-	// Допуск для записи и синхронизации манифеста на ВМ.
-	if elapsed := failed.EndedAt.Sub(*failed.StartedAt); elapsed < time.Second || elapsed > 2*time.Second {
-		t.Fatalf("задача с таймаутом 1 с завершилась за %v", elapsed)
+	// Допуск стендового теста относится только к возврату из Read.
+	if at.IsZero() || at.Before(deadline) || at.Sub(deadline) > 100*time.Millisecond {
+		t.Fatalf("чтение не прервано в допуске: срок %v, возврат %v", deadline, at)
 	}
+	if finished.Before(at) {
+		t.Fatal("нарушен порядок чтения и завершения задачи")
+	}
+	t.Logf("чтение %v, завершение сохранения %v, сохранено %d байт, SHA-256 и журнал проверены", at.Sub(*failed.StartedAt), finished.Sub(at), len(raw))
 	if os.Geteuid() == 0 {
-		if next == nil || next.StartedAt == nil || next.StartedAt.Before(*failed.EndedAt) || next.StartedAt.Sub(*failed.EndedAt) > time.Second {
-			t.Fatalf("следующая задача не запущена вовремя: %+v", next)
+		if next == nil || next.StartedAt == nil || next.StartedAt.Before(*failed.EndedAt) || next.StartedAt.Before(finished) {
+			t.Fatalf("не подтверждён переход к logs: %+v", next)
 		}
-		t.Logf("inspect завершён за %v, до запуска logs прошло %v", failed.EndedAt.Sub(*failed.StartedAt), next.StartedAt.Sub(*failed.EndedAt))
+		t.Logf("после сохранения до следующей задачи %v, всего %v", next.StartedAt.Sub(finished), next.StartedAt.Sub(*failed.StartedAt))
 	}
 }
 

@@ -16,7 +16,13 @@
 
 #set enum(numbering: "1)")
 #set text(lang: "ru", hyphenate: true)
-#set par(justify: true)
+#set par(justify: true, spacing: 0.75em)
+// Сохраняем оформление введения при использовании исходного пакета 0.2.0.
+#show heading.where(level: 1, body: [ВВЕДЕНИЕ]): set heading(numbering: none)
+#show heading.where(level: 1, body: [ВВЕДЕНИЕ]): it => {
+  pagebreak(weak: true)
+  align(center, block(below: 2em, strong(it.body)))
+}
 
 // Алгоритмы представлены блок-схемами и UML-диаграммой деятельности.
 
